@@ -1,0 +1,9 @@
+{
+  "name": "tpf-part-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI part builder API for the True Part Fabrication website",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

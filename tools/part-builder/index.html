@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-tpf-theme="black">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Part Builder: Design Brackets, Plates &amp; Custom Parts | True Part Fabrication</title>
+<meta name="description" content="Build a custom bracket, plate, washer, gusset, or spacer in your browser. Describe it to the AI part builder or start from a template, see it in 3D, download DXF or STL, and get a quote for laser-cut sheet metal or 3D printing.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://truepart-fabrication.onrender.com/tools/part-builder/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="True Part Fabrication">
+<meta property="og:title" content="Part builder">
+<meta property="og:description" content="Build a custom bracket, plate, washer, gusset, or spacer in your browser. Describe it to the AI part builder or start from a template, see it in 3D, download DXF or STL, and get a quote for laser-cut sheet metal or 3D printing.">
+<meta property="og:url" content="https://truepart-fabrication.onrender.com/tools/part-builder/">
+<meta property="og:image" content="https://truepart-fabrication.onrender.com/assets/img/svc-bracket-black.jpg">
+<meta property="og:image:width" content="1000"><meta property="og:image:height" content="750">
+<meta property="og:image:alt" content="Rendering of a custom manufactured part">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070708">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../assets/img/favicon-48.png">
+<link rel="apple-touch-icon" href="../../assets/img/icon-180.png">
+<link rel="manifest" href="../../assets/manifest.webmanifest">
+<link rel="preload" href="../../assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=14">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Part builder: brackets, plates and custom parts", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://truepart-fabrication.onrender.com/tools/part-builder/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://truepart-fabrication.onrender.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://truepart-fabrication.onrender.com/resources/"}, {"@type": "ListItem", "position": 3, "name": "Part builder", "item": "https://truepart-fabrication.onrender.com/tools/part-builder/"}]}</script>
+<style>
+#pb{--pb-fill:rgba(227,38,47,.16);--pb-stroke:#ff4a52;--pb-bend:#f5b301}
+.pb-ai{border:1px solid rgba(227,38,47,.45);background:linear-gradient(135deg,rgba(227,38,47,.13),rgba(227,38,47,.02));border-radius:10px;padding:26px;display:grid;gap:14px}
+.pb-ai h2{font-size:clamp(1.3rem,2.2vw,1.7rem)}
+.pb-ai p{color:var(--muted);max-width:60ch}
+.pb-ai textarea{font:400 1rem var(--f-body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;min-height:96px;resize:vertical;width:100%;box-sizing:border-box}
+.pb-ex{display:flex;flex-wrap:wrap;gap:8px}
+.pb-ex button{font:500 .78rem var(--f-body);color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer;text-align:left}
+.pb-ex button:hover{color:var(--ink);border-color:var(--accent)}
+.pb-ai-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pb-ai-out{border-left:3px solid var(--accent);padding:10px 14px;color:var(--ink);background:var(--surface);border-radius:0 6px 6px 0}
+.pb-ai-out.warn{border-color:#f5b301}
+.pb-h{margin:56px 0 18px;display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.pb-h h2{font-size:clamp(1.2rem,2vw,1.5rem)}
+.pb-cat{margin-bottom:18px}.pb-cat h3{font:500 .72rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
+.pb-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pb-tile{display:grid;gap:8px;justify-items:center;padding:12px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:500 .85rem var(--f-body);cursor:pointer;transition:border-color .2s}
+.pb-tile svg{width:100%;max-width:120px;height:auto;--pb-fill:rgba(255,255,255,.06);--pb-stroke:#bbb}
+.pb-tile:hover{border-color:var(--muted)}
+.pb-tile[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.pb-tile[aria-pressed=true] svg{--pb-stroke:#ff4a52;--pb-fill:rgba(227,38,47,.18)}
+.pb-main{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:24px;align-items:start}
+#pb-form{display:grid;gap:16px;max-width:none;grid-template-columns:1fr}
+#pb-form .pb-tn{font-size:1.15rem;color:var(--ink);font-family:var(--f-body);letter-spacing:0;text-transform:none}
+#pb-form .pb-td{color:var(--muted);font-size:.92rem;margin-top:-6px}
+#pb-params{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#pb-params label{font-size:.68rem}
+.pb-units{display:flex;gap:6px}
+.pb-units label{display:flex!important;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+.pb-units input{accent-color:var(--accent);padding:0}
+.pb-view{display:grid;gap:14px;position:sticky;top:90px}
+#pb-3d{height:340px;border:1px solid var(--line);border-radius:10px;background:radial-gradient(circle at 50% 35%,#24262b,#0d0e10);overflow:hidden;position:relative;touch-action:none}
+#pb-3d canvas{display:block;width:100%!important;height:100%!important}
+#pb-3d .tag,.pb-flat .tag{position:absolute;left:12px;top:10px;font:500 .66rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);pointer-events:none}
+.pb-no3d{padding:24px;color:var(--muted)}
+.pb-flat{border:1px solid var(--line);border-radius:10px;background:var(--surface);position:relative;padding:28px 10px 8px}
+.pb-flat svg{width:100%;height:auto;display:block}
+.pb-flat p{font-size:.8rem;color:var(--faint);padding:0 8px 6px}
+#pb-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#pb-stats div{border:1px solid var(--line);border-radius:8px;padding:12px;display:grid;gap:4px}
+#pb-stats b{font-size:.92rem;color:var(--ink);font-weight:600}
+#pb-stats small{color:var(--muted);font-weight:400}
+#pb-stats span{font:500 .62rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+#pb-warn{border:1px solid rgba(245,179,1,.5);background:rgba(245,179,1,.07);border-radius:8px;padding:14px 16px}
+#pb-warn .k{font:500 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:#f5b301;margin-bottom:6px}
+#pb-warn ul{margin:0;padding-left:18px;display:grid;gap:4px;color:var(--ink);font-size:.92rem}
+.pb-act{display:flex;gap:10px;flex-wrap:wrap}
+.btn.ghost.pb-sm{padding:10px 16px}
+@media (max-width:900px){.pb-main{grid-template-columns:1fr}.pb-view{position:static;order:-1}#pb-3d{height:280px}#pb-stats{grid-template-columns:1fr}}
+@media (max-width:420px){#pb-params{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<aside class="opening" aria-label="Opening"><div class="wrap">Opening January 1, 2027 <span aria-hidden="true">·</span> <a href="../../quote/">Quote requests welcome now</a> <span aria-hidden="true">·</span> <a href="../../es/" hreflang="es" lang="es">Español</a></div></aside>
+<header id="hdr">
+<div class="wrap bar">
+<a class="brand" href="../../" aria-label="True Part Fabrication home"><img fetchpriority="high" src="../../assets/img/logo-black.png" alt="True Part Fabrication" width="800" height="493"></a>
+<nav class="main" aria-label="Main">
+<a class="l" href="../../services/">Services</a>
+<a class="l" href="../../business/">For business</a>
+<a class="l" href="../../parts/">Parts</a>
+<a class="l" href="../../process/">Process</a>
+<a class="l" aria-current="page" href="../../resources/">Resources</a>
+<a class="l" href="../../faq/">FAQ</a>
+<a class="l" href="../../about/">About</a>
+<a class="icon-l s" href="../../search/" aria-label="Search the site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+<a class="list-pill" id="list-pill" href="../../request-list/" hidden>Cart <b id="list-n">0</b></a>
+<a class="btn" href="../../quote/">Request a quote</a>
+<button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</nav>
+</div>
+</header>
+<div class="mnav" id="mnav" hidden><div class="wrap"><nav aria-label="Menu"><ul><li><a href="../../#services">Services</a></li><li><a href="../../#business">For business</a></li><li><a href="../../parts/">Parts catalog</a></li><li><a href="../../pricing/">Pricing</a></li><li><a href="../../#process">Process</a></li><li><a href="../../resources/">Resources</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../#about">About</a></li><li><a href="../../reorder/">Reorder a part</a></li><li><a href="../../my-shop/">My shop</a></li><li><a href="../../search/">Search</a></li><li><a href="../../es/">Español</a></li><li><a href="tel:+12095544800">Call (209) 554-4800</a></li></ul><a class="btn" href="../../#quote">Request a quote <span class="ar">→</span></a></nav></div></div>
+<main id="main"><noscript><div class="wrap"><p class="noscript">This tool needs JavaScript. You can still <a href="../../quote/" style="color:var(--ink)">request a quote</a> and describe what you need.</p></div></noscript>
+<div class="page-hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../resources/">Resources</a><span aria-hidden="true">/</span><span aria-current="page">Part builder</span></nav>
+<h1>Part builder</h1>
+<p class="lead">Design a bracket, plate, washer, gusset, or spacer in a few minutes. Describe it to the AI builder or start from a template, check it in 3D, then download the file or send it to us for a written quote in laser-cut sheet metal or 3D-printed plastic.</p>
+</div></div>
+<div class="wrap" id="pb" data-ai="https://tpf-part-ai.onrender.com" style="padding-block:40px 90px">
+<section class="pb-ai" aria-labelledby="pb-ai-h">
+<div class="label">AI part builder</div>
+<h2 id="pb-ai-h">Describe it. <em class="s">We'll draft it.</em></h2>
+<p>Tell us the shape, size, holes, material, and how many. The AI picks a template and fills in the numbers, and you can adjust anything after.</p>
+<label for="pb-ai-text" class="sr-only" style="position:absolute;left:-9999px">Describe your part</label>
+<textarea id="pb-ai-text" maxlength="800" placeholder="e.g. L bracket, 2 in by 3 in legs, 1.5 in wide, two 1/4 in holes in each leg, 1/8 in steel, qty 10"></textarea>
+<div class="pb-ex" aria-label="Examples"><button type="button" data-ex="L bracket, 2 in by 3 in legs, 1.5 in wide, two 1/4 in holes in each leg, 1/8 in steel, qty 10">L bracket, 2 in by 3 in legs, 1.5 in wide, two 1/4 in holes in each leg, 1/8 in steel, qty 10</button><button type="button" data-ex="Aluminum plate 6 x 4 inches with a 1/4 inch hole in each corner">Aluminum plate 6 x 4 inches with a 1/4 inch hole in each corner</button><button type="button" data-ex="3/4 inch spacers with a hole for a 1/4-20 bolt, 1 inch long, printed, 20 pieces">3/4 inch spacers with a hole for a 1/4-20 bolt, 1 inch long, printed, 20 pieces</button><button type="button" data-ex="VESA 100 plate for a monitor arm, 16 gauge stainless">VESA 100 plate for a monitor arm, 16 gauge stainless</button></div>
+<div class="pb-ai-row"><button type="button" class="btn" id="pb-ai-go">Build it</button><span style="color:var(--faint);font-size:.85rem">AI can get details wrong. Check the dimensions before you order.</span></div>
+<div class="pb-ai-out" id="pb-ai-out" aria-live="polite" hidden></div>
+</section>
+<div class="pb-h"><h2>Or start from a template</h2>
+<div class="pb-units" role="radiogroup" aria-label="Units"><label><input type="radio" name="pb-unit" value="in">Inches</label><label><input type="radio" name="pb-unit" value="mm">Millimeters</label></div></div>
+<div id="pb-gallery"></div>
+<div class="pb-h" id="pb-build"><h2>Your part</h2></div>
+<div class="pb-main">
+<form class="ab" id="pb-form" novalidate onsubmit="return false">
+<fieldset><legend>Template</legend><div class="pb-tn" id="pb-tname"></div><p class="pb-td" id="pb-tdesc"></p><div id="pb-params"></div>
+<button type="button" class="btn ghost pb-sm" id="pb-reset" style="justify-self:start">Reset sizes</button></fieldset>
+<fieldset><legend>Material</legend>
+<label for="pb-proc">Process<select id="pb-proc"><option value="metal">Sheet metal, laser cut</option><option value="print">3D printed</option></select></label>
+<label for="pb-mat">Material<select id="pb-mat"></select></label>
+<label id="pb-thm">Thickness<select></select></label>
+<label id="pb-thp">Thickness (<span>in</span>)<input type="number" inputmode="decimal" min="0" step="0.001"></label>
+<label for="pb-qty">Quantity<input id="pb-qty" type="number" inputmode="numeric" min="1" value="1"></label>
+</fieldset>
+</form>
+<div class="pb-view">
+<div id="pb-3d" aria-label="3D preview. Drag to rotate, pinch or scroll to zoom."><span class="tag">3D preview · drag to rotate</span></div>
+<div class="pb-flat"><span class="tag">Drawing</span><svg id="pb-svg" viewBox="0 0 620 380" role="img" aria-label="Part drawing"></svg><p id="pb-flatnote"></p></div>
+<div id="pb-stats"></div>
+<div id="pb-warn" hidden></div>
+<div class="pb-act"><a class="btn" id="pb-req" href="../../quote/" data-part="">Request a quote <span class="ar">→</span></a><button type="button" class="btn ghost pb-sm" id="pb-dxf">Download DXF</button><button type="button" class="btn ghost pb-sm" id="pb-stl">Download STL</button></div>
+</div>
+</div>
+<p class="legal" style="margin-top:36px">Every part gets a written quote before we make anything, and we check the file first. Sheet metal parts are laser cut and formed by a precision partner shop; bent dimensions are outside dimensions, and the flat pattern assumes an inside bend radius equal to the material thickness. Weights are estimates. Parts from this builder are for non-load-rated, non-safety-critical uses only: no lifting, structural, vehicle, child-safety, or pool-safety parts.</p>
+</div>
+<script type="application/json" id="pb-templates">[{"id":"plate","cat":"Basic","name":"Rectangle plate","desc":"Flat rectangular plate with optional rounded corners and holes.","params":[["w","Width",100,5,1100,"len"],["h","Height",60,5,760,"len"],["r","Corner radius",3,0,200,"len"],["holes","Holes",0,0,0,"sel",["None","Center","4 corners","2 ends"]],["hd","Hole diameter",6,1,200,"len"],["inset","Hole inset from edge",10,2,300,"len"]]},{"id":"disc","cat":"Basic","name":"Disc / flange","desc":"Round disc with an optional center hole and bolt circle.","params":[["d","Outside diameter",80,5,760,"len"],["ch","Center hole diameter",20,0,700,"len"],["n","Bolt holes",4,0,24,"int"],["bc","Bolt circle diameter",60,2,740,"len"],["hd","Bolt hole diameter",6,1,100,"len"]]},{"id":"ring","cat":"Basic","name":"Washer / ring","desc":"Flat washer, ring, or gasket shape.","params":[["od","Outside diameter",40,3,760,"len"],["id","Inside diameter",20,1,740,"len"]]},{"id":"gusset","cat":"Brackets","name":"Corner gusset","desc":"Right-triangle gusset with holes along each leg.","params":[["a","Leg A (bottom)",80,15,760,"len"],["b","Leg B (side)",80,15,760,"len"],["n","Holes per leg",2,0,6,"int"],["hd","Hole diameter",6,1,60,"len"],["inset","Hole distance from leg",12,3,200,"len"]]},{"id":"strap","cat":"Brackets","name":"Flat strap","desc":"Flat bar or mending plate with a row of holes.","params":[["l","Length",150,10,1100,"len"],["w","Width",25,5,300,"len"],["ends","Ends",0,0,0,"sel",["Square","Round"]],["n","Holes",3,0,30,"int"],["hd","Hole diameter",6,1,100,"len"],["e","First hole from end",12,2,300,"len"]]},{"id":"slotted","cat":"Brackets","name":"Slotted strap","desc":"Strap with adjustment slots, round ends.","params":[["l","Length",150,20,1100,"len"],["w","Width",30,8,300,"len"],["n","Slots",2,1,4,"int"],["sl","Slot length",40,5,600,"len"],["sw","Slot width",6.5,1,100,"len"]]},{"id":"corner","cat":"Brackets","name":"Flat corner plate","desc":"Flat L-shaped plate for reinforcing corners.","params":[["a","Arm A length",100,20,1100,"len"],["b","Arm B length",100,20,760,"len"],["w","Arm width",25,8,300,"len"],["hd","Hole diameter",6,1,60,"len"],["e","End hole from end",12,3,200,"len"]]},{"id":"lbracket","cat":"Bent brackets","name":"L bracket","desc":"90 degree angle bracket, one bend. Outside dimensions.","bent":true,"params":[["a","Leg A (base) length",50,8,500,"len"],["b","Leg B (upright) length",50,8,500,"len"],["w","Width",40,8,1000,"len"],["na","Holes in leg A",2,0,10,"int"],["nb","Holes in leg B",2,0,10,"int"],["hd","Hole diameter",6,1,60,"len"]]},{"id":"ubracket","cat":"Bent brackets","name":"U bracket / channel","desc":"Channel with two 90 degree bends. Outside dimensions.","bent":true,"params":[["base","Base width (outside)",50,10,500,"len"],["h","Leg height (outside)",40,8,300,"len"],["w","Length",60,8,1000,"len"],["nb","Holes in base",2,0,10,"int"],["nl","Holes in each leg",1,0,10,"int"],["hd","Hole diameter",6,1,60,"len"]]},{"id":"grid","cat":"Mounting","name":"Hole-pattern plate","desc":"Plate with a grid of holes, centered.","params":[["w","Width",120,10,1100,"len"],["h","Height",80,10,760,"len"],["r","Corner radius",4,0,200,"len"],["rows","Rows",2,1,30,"int"],["cols","Columns",3,1,30,"int"],["px","Column spacing",40,2,1000,"len"],["py","Row spacing",40,2,700,"len"],["hd","Hole diameter",6,1,100,"len"]]},{"id":"vesa","cat":"Mounting","name":"VESA mount plate","desc":"Square plate with a VESA hole pattern for monitors and TVs.","params":[["p","VESA pattern",1,0,0,"sel",["75 x 75","100 x 100","200 x 200"]],["s","Plate size",130,40,400,"len"],["r","Corner radius",6,0,100,"len"],["hd","Hole diameter",5,2,12,"len"],["ch","Center hole diameter",0,0,150,"len"]]},{"id":"spacer","cat":"Extras","name":"Round spacer / standoff","desc":"Tube spacer, 3D printed only.","printOnly":true,"params":[["od","Outside diameter",12,3,200,"len"],["id","Inside diameter",6.5,0,190,"len"],["len","Length",15,1,300,"len"]]}]</script>
+<script type="importmap">{"imports":{"three":"../../assets/vendor/three.module.min.js"}}</script>
+<script type="module" src="../../assets/part-builder.js?v=1"></script>
+</main>
+<footer>
+<div class="wrap">
+<div class="foot">
+<div><img src="../../assets/img/logo-black.png" alt="True Part Fabrication" width="800" height="493" loading="lazy" decoding="async"><p style="color:var(--muted);margin-top:18px;max-width:28em;font-size:.95rem">Replacement parts, custom fabrication, and small-batch manufacturing in Modesto, California.</p></div>
+<div><h2 class="fh">Explore</h2><ul><li><a href="../../services/">Services</a></li><li><a href="../../business/">For business</a></li><li><a href="../../parts/">Compatible parts</a></li><li><a href="../../bundles/">Part sets</a></li><li><a href="../../pricing/">Pricing</a></li><li><a href="../../projects/">Projects</a></li><li><a href="../../process/">Process</a></li><li><a href="../../resources/">Resources</a></li><li><a href="../../tools/hose-size-finder/">Hose size finder</a></li><li><a href="../../sizes/">Size chart</a></li><li><a href="../../tools/will-it-fit/">Will it fit?</a></li><li><a href="../../tools/inch-mm-converter/">Inch–mm converter</a></li><li><a href="../../tools/part-builder/">Adapter builder</a></li><li><a href="../../glossary/">Glossary</a></li><li><a href="../../faq/">FAQ</a></li></ul></div>
+<div><h2 class="fh">Parts by brand</h2><ul><li><a href="../../brands/dewalt/">DeWalt</a></li><li><a href="../../brands/milwaukee/">Milwaukee</a></li><li><a href="../../brands/ryobi/">RYOBI</a></li><li><a href="../../brands/ridgid/">RIDGID</a></li><li><a href="../../brands/makita/">Makita</a></li><li><a href="../../brands/craftsman/">Craftsman</a></li><li><a href="../../brands/shop-vac/">Shop-Vac</a></li><li><a href="../../brands/vacmaster/">Vacmaster</a></li><li><a href="../../brands/wen/">WEN</a></li><li><a href="../../parts/">All brands</a></li></ul></div>
+<div><h2 class="fh">Contact</h2><ul><li><a href="../../quote/">Request a quote</a></li><li><a href="../../reorder/">Reorder a part</a></li><li><a href="../../request-list/">Cart</a></li><li><a href="../../my-shop/">My shop</a></li><li><a href="../../whats-new/">What's new</a></li><li><a href="tel:+12095544800">Call (209) 554-4800</a></li><li><a href="https://www.ebay.com/usr/truepartfabrication" target="_blank" rel="noopener">eBay store<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="../../search/">Search</a></li><li><a href="../../es/" hreflang="es" lang="es">Español</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms of Service</a></li><li><a href="../../sitemap/">Site map</a></li></ul></div>
+</div>
+<div class="copy-line"><span>© 2026 True Part Fabrication LLC</span><span><a href="../../business/" style="color:inherit;text-decoration:none">Modesto · Ceres · Turlock · Manteca · Tracy · Stockton</a></span></div>
+</div>
+</footer>
+<script src="../../assets/qrcode.min.js" defer></script>
+<script src="../../assets/site.js?v=15" defer></script>
+</body>
+</html>

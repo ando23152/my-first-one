@@ -15,7 +15,7 @@
     if(form){fill(text);e.preventDefault();document.getElementById('quote').scrollIntoView({behavior:innerWidth<=900?'smooth':'instant',block:'start'})}
     else{store('tpf-part',text)}
   });
-  function fill(t){var d=document.getElementById('q-desc');if(!d){var e=document.getElementById('e-desc');if(e){e.value=t+'\nMi modelo: ';}return}document.getElementById('q-type').value=/^Custom adapter/.test(t)?'Custom part or prototype':'Replacement part';d.value=t+'\nMy model: ';setTimeout(function(){document.getElementById('q-name').focus({preventScroll:true})},600)}
+  function fill(t){var d=document.getElementById('q-desc');if(!d){var e=document.getElementById('e-desc');if(e){e.value=t+'\nMi modelo: ';}return}var qt=document.getElementById('q-type');qt.value=/^Custom part from the part builder/.test(t)?(/Process: Sheet metal/.test(t)?'Sheet metal part':'Custom part or prototype'):/^Custom adapter/.test(t)?'Custom part or prototype':'Replacement part';d.value=t+(/^Custom part from the part builder/.test(t)?'\nNotes: ':'\nMy model: ');setTimeout(function(){document.getElementById('q-name').focus({preventScroll:true})},600)}
 
   // ---- save form drafts on this device ----
   ['qf','qf-es','rl-form'].concat([].map.call(document.querySelectorAll('form.xform[id]'),function(f){return f.id})).filter(function(x,i,a){return a.indexOf(x)===i}).forEach(function(id){
