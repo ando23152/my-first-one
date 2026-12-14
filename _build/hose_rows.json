@@ -907,7 +907,7 @@
   "m": "AT18303P-4A",
   "d": "Husky 4 Gal. poly wet/dry vac, 5 ft hose",
   "t": "vacuum",
-  "c": "1-1/4 in. hose (per Slickdeals commenter)",
+  "c": "1-1/4 in. hose (owner-reported)",
   "w": "1-1/4 in. accessories",
   "conf": "Verify",
   "s": [
@@ -920,7 +920,7 @@
   "m": "AT18304-6B",
   "d": "Husky 6 Gal. 4.0 Peak HP stainless wet/dry vac, locking hose, wands, filters, dust bag",
   "t": "vacuum",
-  "c": "1-1/4 in. hose (per Slickdeals commenter), 5 ft",
+  "c": "1-1/4 in. hose (owner-reported), 5 ft",
   "w": "1-1/4 in. accessories; Universal AT19-3100 6-gal bags (generic fit claim)",
   "conf": "Verify",
   "s": [
@@ -933,7 +933,7 @@
   "m": "AT18503-10C",
   "d": "Husky 10 Gal. 6.0 Peak HP stainless wet/dry vac",
   "t": "vacuum",
-  "c": "1-7/8 in. x 6 ft hose (per manual)",
+  "c": "1-7/8 in. x 6 ft hose (per the owner's manual)",
   "w": "1-7/8 in. accessories; cartridge filter 6-16 gal (Universal AT08-2566 claims Husky 6-16 gal)",
   "conf": "Confirmed",
   "s": [
@@ -1050,7 +1050,7 @@
   "m": "0940-20",
   "d": "M18 FUEL compact jobsite vacuum (0.25 gal)",
   "t": "vacuum",
-  "c": "1-1/4 in (inferred from 49-90-2018 compat list)",
+  "c": "1-1/4 in (based on the 49-90-2018 compatibility list)",
   "w": "49-90-2018",
   "conf": "Confirmed",
   "s": [
@@ -2560,7 +2560,7 @@
   "b": "WEN",
   "sys": "Separator",
   "m": "DCA022",
-  "d": "21 in. cyclone separator lid, 4 in. ports, fits 30-gal metal can (lip <=20-3/4 in.)",
+  "d": "21 in. cyclone separator lid, 4 in. ports, fits 30-gal metal can (lip up to 20-3/4 in.)",
   "t": "Cyclone lid",
   "c": "4 in. in/out + internal 90 elbow",
   "w": "DC3401/DC3474/DC1300 via 4 in. hose",
@@ -2573,7 +2573,7 @@
   "b": "WEN",
   "sys": "Separator",
   "m": "DCA021",
-  "d": "12 in. cyclone separator lid, 2-1/2 in. ports, fits 5-gal bucket (lip <=11-3/4 in.)",
+  "d": "12 in. cyclone separator lid, 2-1/2 in. ports, fits 5-gal bucket (lip up to 11-3/4 in.)",
   "t": "Cyclone lid",
   "c": "2-1/2 in. in/out",
   "w": "VC4710/VC9209 need 1-1/4 to 2-1/2 in. adapter",
@@ -3078,7 +3078,7 @@
   "m": "CMXEVBE17595",
   "d": "16 gal 6.5 peak HP wet/dry shop vac with attachments",
   "t": "vacuum",
-  "c": "Page lists both 2.5 in. dia. hose and 1-7/8 in. x 7 ft hose",
+  "c": "Listed with both a 2-1/2 in. hose and a 1-7/8 in. x 7 ft hose",
   "w": "",
   "conf": "Verify",
   "s": [

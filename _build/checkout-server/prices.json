@@ -299,7 +299,7 @@
    "ship": "small"
   },
   "shark-1539fc3000-soft-brushroll-front-roller": {
-   "name": "Soft brushroll ( front roller)",
+   "name": "Soft brushroll (front roller)",
    "ref": "Replaces Shark 1539FC3000",
    "cents": 1799,
    "ship": "medium"
@@ -312,7 +312,7 @@
   },
   "prolux-prolux-10qt-multi-surface-14-in-floor-tool": {
    "name": "Multi-surface 14 in. floor tool",
-   "ref": "For Prolux Prolux 10qt",
+   "ref": "For Prolux 10qt",
    "cents": 2499,
    "ship": "medium"
   },

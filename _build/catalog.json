@@ -552,7 +552,7 @@
   {
    "b": "WEN",
    "oem": "DCA021",
-   "n": "12 in. cyclone separator lid, 2-1/2 in. ports, fits 5-gal bucket (lip <=11-3/4 in.)",
+   "n": "12 in. cyclone separator lid, 2-1/2 in. ports, fits 5-gal bucket (lip up to 11-3/4 in.)",
    "f": "VC4710/VC9209 need 1-1/4 to 2-1/2 in. adapter",
    "mat": "PETG / PA-CF",
    "pp": false,
@@ -561,7 +561,7 @@
   {
    "b": "WEN",
    "oem": "DCA022",
-   "n": "21 in. cyclone separator lid, 4 in. ports, fits 30-gal metal can (lip <=20-3/4 in.)",
+   "n": "21 in. cyclone separator lid, 4 in. ports, fits 30-gal metal can (lip up to 20-3/4 in.)",
    "f": "DC3401/DC3474/DC1300 via 4 in. hose",
    "mat": "PETG / PA-CF",
    "pp": false,
@@ -734,7 +734,7 @@
   {
    "b": "Shark",
    "oem": "1539FC3000",
-   "n": "Soft brushroll ( front roller)",
+   "n": "Soft brushroll (front roller)",
    "f": "AZ3000, AZ3000C, AZ3000W, AZ3002, AZ3002C, LA555, LA700, LA702, UV900",
    "mat": "PETG",
    "pp": true,
