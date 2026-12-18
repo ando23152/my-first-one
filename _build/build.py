@@ -211,14 +211,14 @@ SECTION_PAGES = {"quote": "quote/", "business": "business/", "process": "process
 def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 ORG = {"@context": "https://schema.org", "@type": "LocalBusiness", "@id": BASE + "/#business", "name": "True Part Fabrication LLC",
-       "url": BASE + "/", "logo": BASE + "/assets/img/logo-black.png?v=3", "image": BASE + "/assets/img/og-image.jpg",
+       "url": BASE + "/", "logo": BASE + "/assets/img/logo-black.png?v=4", "image": BASE + "/assets/img/og-image.jpg",
        "description": "Custom part manufacturing, replacement parts, and small-batch production in Modesto, California.",
        "address": {"@type": "PostalAddress", "addressLocality": "Modesto", "addressRegion": "CA", "addressCountry": "US"},
        "areaServed": ["Modesto", "Ceres", "Turlock", "Manteca", "Tracy", "Stockton", "Stanislaus County", "San Joaquin County"],
        "sameAs": [EBAY], "telephone": "+1-209-554-4800",
        "priceRange": "$$", "currenciesAccepted": "USD", "knowsAbout": ["Additive manufacturing", "Replacement parts", "Reverse engineering", "Jigs and fixtures", "Small-batch manufacturing"]}
 
-ORG["logo"] = {"@type": "ImageObject", "url": BASE + "/assets/img/logo-black.png?v=3", "width": 800, "height": 492}
+ORG["logo"] = {"@type": "ImageObject", "url": BASE + "/assets/img/logo-black.png?v=4", "width": 800, "height": 661}
 ORG["areaServed"] = ORG["areaServed"] + [{"@type": "Country", "name": "United States"}]
 ORG["contactPoint"] = [{"@type": "ContactPoint", "telephone": "+1-209-554-4800", "contactType": "customer service", "areaServed": "US-CA"}]
 
@@ -302,7 +302,7 @@ def swapimgs(h):
     def r(m):
         name = m.group(3)
         light = "logo-light.png" if name == "logo-dark.png" else name.replace(".jpg", "-light.jpg")
-        black = "logo-black.png?v=3" if name == "logo-dark.png" else name.replace(".jpg", "-black.jpg")
+        black = "logo-black.png?v=4" if name == "logo-dark.png" else name.replace(".jpg", "-black.jpg")
         return '<img' + m.group(1) + ' src="' + m.group(2) + name + '" data-light="' + m.group(2) + light + '" data-black="' + m.group(2) + black + '"'
     return SWAP.sub(r, h)
 MM = {"15/16 in": "23.8 mm", "1 in": "25.4 mm", "1-1/4 in": "31.8 mm", "1-3/8 in": "34.9 mm", "1-1/2 in": "38.1 mm", "1-2/3 in": "42.3 mm", "1-3/4 in": "44.5 mm",
