@@ -71,7 +71,7 @@ def header_es(c):
 <div class="opening" role="note"><div class="wrap">Abrimos el 1 de enero de 2027 <span aria-hidden="true">·</span> <a href="{L('es/', 'cotizar')}">Ya aceptamos solicitudes de cotización</a></div></div>
 <header id="hdr">
   <div class="wrap bar">
-    <a class="brand" href="{L('es/')}" aria-label="True Part Fabrication, inicio en español"><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="493"></a>
+    <a class="brand" href="{L('es/')}" aria-label="True Part Fabrication, inicio en español"><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="657"></a>
     <nav class="main" aria-label="Principal">
       <a class="l" href="{L('es/', 'servicios')}">Servicios</a>
       <a class="l" href="{L('es/', 'industrias')}">Industrias</a>
@@ -92,7 +92,7 @@ def footer_es(c):
     return f"""<footer>
   <div class="wrap">
     <div class="foot">
-      <div><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="493" loading="lazy"><p style="color:var(--muted);margin-top:18px;max-width:28em;font-size:.95rem">Piezas de repuesto, fabricación a medida y producción en lotes pequeños en Modesto, California.</p></div>
+      <div><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="657" loading="lazy"><p style="color:var(--muted);margin-top:18px;max-width:28em;font-size:.95rem">Piezas de repuesto, fabricación a medida y producción en lotes pequeños en Modesto, California.</p></div>
       <div><h2 class="fh">Explorar</h2><ul><li><a href="{L('es/', 'servicios')}">Servicios</a></li><li><a href="{L('es/', 'industrias')}">Industrias</a></li><li><a href="{L('es/preguntas-frecuentes/')}">Preguntas frecuentes</a></li><li><a href="{L('es/piezas/')}">Catálogo de piezas</a></li><li><a href="{L('tools/hose-size-finder/')}" hreflang="en">Tamaños de manguera (inglés)</a></li><li><a href="{L('')}" hreflang="en" lang="en">English</a></li></ul></div>
       <div><h2 class="fh">Contacto</h2><ul><li><a href="{L('es/', 'cotizar')}">Pedir cotización</a></li><li><a href="tel:+12095544800">Llamar al (209) 554-4800</a></li><li><a href="{B.EBAY}" target="_blank" rel="noopener">Tienda en eBay</a></li><li><a href="{L('privacy/')}" hreflang="en">Privacidad (inglés)</a></li><li><a href="{L('terms/')}" hreflang="en">Términos de servicio (inglés)</a></li></ul></div>
     </div>
