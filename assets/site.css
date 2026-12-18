@@ -5,3 +5,7 @@
 .brand img{height:74px}
 @media (max-width:900px){.brand img{height:62px}}
 @media (max-width:420px){.brand img{height:56px}}
+/* transparent viper logo: same size as the old mark */
+.brand img{height:56px}
+@media (max-width:900px){.brand img{height:52px}}
+@media (max-width:420px){.brand img{height:46px}}

@@ -211,14 +211,14 @@ SECTION_PAGES = {"quote": "quote/", "business": "business/", "process": "process
 def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 ORG = {"@context": "https://schema.org", "@type": "LocalBusiness", "@id": BASE + "/#business", "name": "True Part Fabrication LLC",
-       "url": BASE + "/", "logo": BASE + "/assets/img/logo-black.png?v=2", "image": BASE + "/assets/img/og-image.jpg",
+       "url": BASE + "/", "logo": BASE + "/assets/img/logo-black.png?v=3", "image": BASE + "/assets/img/og-image.jpg",
        "description": "Custom part manufacturing, replacement parts, and small-batch production in Modesto, California.",
        "address": {"@type": "PostalAddress", "addressLocality": "Modesto", "addressRegion": "CA", "addressCountry": "US"},
        "areaServed": ["Modesto", "Ceres", "Turlock", "Manteca", "Tracy", "Stockton", "Stanislaus County", "San Joaquin County"],
        "sameAs": [EBAY], "telephone": "+1-209-554-4800",
        "priceRange": "$$", "currenciesAccepted": "USD", "knowsAbout": ["Additive manufacturing", "Replacement parts", "Reverse engineering", "Jigs and fixtures", "Small-batch manufacturing"]}
 
-ORG["logo"] = {"@type": "ImageObject", "url": BASE + "/assets/img/logo-black.png?v=2", "width": 800, "height": 657}
+ORG["logo"] = {"@type": "ImageObject", "url": BASE + "/assets/img/logo-black.png?v=3", "width": 800, "height": 492}
 ORG["areaServed"] = ORG["areaServed"] + [{"@type": "Country", "name": "United States"}]
 ORG["contactPoint"] = [{"@type": "ContactPoint", "telephone": "+1-209-554-4800", "contactType": "customer service", "areaServed": "US-CA"}]
 
@@ -262,7 +262,7 @@ def header(c):
 <div class="opening" role="note"><div class="wrap">Opening January 1, 2027 <span aria-hidden="true">·</span> <a href="{L('', 'quote')}">Quote requests welcome now</a> <span aria-hidden="true">·</span> <a href="{L('es/')}" hreflang="es" lang="es">Español</a></div></div>
 <header id="hdr">
   <div class="wrap bar">
-    <a class="brand" href="{L('')}" aria-label="True Part Fabrication home"><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="657"></a>
+    <a class="brand" href="{L('')}" aria-label="True Part Fabrication home"><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="492"></a>
     <nav class="main" aria-label="Main">
       <a class="l" href="{L('services/')}">Services</a>
       <a class="l" href="{L('', 'business')}">For business</a>
@@ -287,7 +287,7 @@ def footer(c):
     return f"""<footer>
   <div class="wrap">
     <div class="foot">
-      <div><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="657" loading="lazy"><p style="color:var(--muted);margin-top:18px;max-width:28em;font-size:.95rem">Replacement parts, custom fabrication, and small-batch manufacturing in Modesto, California.</p></div>
+      <div><img src="{c.asset('img/logo-dark.png')}" alt="True Part Fabrication" width="800" height="492" loading="lazy"><p style="color:var(--muted);margin-top:18px;max-width:28em;font-size:.95rem">Replacement parts, custom fabrication, and small-batch manufacturing in Modesto, California.</p></div>
       <div><h2 class="fh">Explore</h2><ul><li><a href="{L('services/')}">Services</a></li><li><a href="{L('', 'business')}">For business</a></li><li><a href="{L('parts/')}">Compatible parts</a></li><li><a href="{L('bundles/')}">Part sets</a></li><li><a href="{L('pricing/')}">Pricing</a></li><li><a href="{L('projects/')}">Projects</a></li><li><a href="{L('', 'process')}">Process</a></li><li><a href="{L('resources/')}">Resources</a></li><li><a href="{L('tools/hose-size-finder/')}">Hose size finder</a></li><li><a href="{L('sizes/')}">Size chart</a></li><li><a href="{L('tools/will-it-fit/')}">Will it fit?</a></li><li><a href="{L('tools/inch-mm-converter/')}">Inch–mm converter</a></li><li><a href="{L('tools/adapter-builder/')}">Adapter builder</a></li><li><a href="{L('glossary/')}">Glossary</a></li><li><a href="{L('faq/')}">FAQ</a></li></ul></div>
       {__import__('seo2').footer_brands(c)}
       <div><h2 class="fh">Contact</h2><ul><li><a href="{L('', 'quote')}">Request a quote</a></li><li><a href="{L('reorder/')}">Reorder a part</a></li><li><a href="{L('request-list/')}">Cart</a></li><li><a href="{L('my-shop/')}">My shop</a></li><li><a href="{L('whats-new/')}">What's new</a></li>{PH}<li><a href="{EBAY}" target="_blank" rel="noopener">eBay store</a></li><li><a href="{L('search/')}">Search</a></li><li><a href="{L('es/')}" hreflang="es" lang="es">Español</a></li><li><a href="{L('privacy/')}">Privacy</a></li><li><a href="{L('terms/')}">Terms of Service</a></li><li><a href="{L('sitemap/')}">Site map</a></li></ul></div>
@@ -302,7 +302,7 @@ def swapimgs(h):
     def r(m):
         name = m.group(3)
         light = "logo-light.png" if name == "logo-dark.png" else name.replace(".jpg", "-light.jpg")
-        black = "logo-black.png?v=2" if name == "logo-dark.png" else name.replace(".jpg", "-black.jpg")
+        black = "logo-black.png?v=3" if name == "logo-dark.png" else name.replace(".jpg", "-black.jpg")
         return '<img' + m.group(1) + ' src="' + m.group(2) + name + '" data-light="' + m.group(2) + light + '" data-black="' + m.group(2) + black + '"'
     return SWAP.sub(r, h)
 MM = {"15/16 in": "23.8 mm", "1 in": "25.4 mm", "1-1/4 in": "31.8 mm", "1-3/8 in": "34.9 mm", "1-1/2 in": "38.1 mm", "1-2/3 in": "42.3 mm", "1-3/4 in": "44.5 mm",
