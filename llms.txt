@@ -5,40 +5,40 @@
 Parts are plastic, made to order, and not genuine brand parts. We do not make safety-critical, pressurized, electrical, braking or steering, child-safety, medical, pool, code-compliance, or food-contact parts.
 
 ## Main pages
-- [Services](https://truepart-fabrication.onrender.com/services/): replacement parts, custom fabrication, electronics enclosures, small-batch manufacturing
-- [Compatible parts catalog](https://truepart-fabrication.onrender.com/parts/): 119 parts by brand and part number
-- [Pricing](https://truepart-fabrication.onrender.com/pricing/): how quotes are priced
-- [FAQ](https://truepart-fabrication.onrender.com/faq/)
-- [Terms of Service](https://truepart-fabrication.onrender.com/terms/)
+- [Services](https://tpf-seo-audit-temp.onrender.com/services/): replacement parts, custom fabrication, electronics enclosures, small-batch manufacturing
+- [Compatible parts catalog](https://tpf-seo-audit-temp.onrender.com/parts/): 119 parts by brand and part number
+- [Pricing](https://tpf-seo-audit-temp.onrender.com/pricing/): how quotes are priced
+- [FAQ](https://tpf-seo-audit-temp.onrender.com/faq/)
+- [Terms of Service](https://tpf-seo-audit-temp.onrender.com/terms/)
 
 ## Tools and guides
-- [Hose and dust port size finder](https://truepart-fabrication.onrender.com/tools/hose-size-finder/)
-- [Adapter builder](https://truepart-fabrication.onrender.com/tools/adapter-builder/)
-- [Material picker](https://truepart-fabrication.onrender.com/tools/material-picker/)
-- [Hose and port size chart, one page per model](https://truepart-fabrication.onrender.com/sizes/)
-- [Inch to mm converter](https://truepart-fabrication.onrender.com/tools/inch-mm-converter/)
-- [Will it fit? compatibility checker](https://truepart-fabrication.onrender.com/tools/will-it-fit/)
-- [Adapter fit problems and fixes](https://truepart-fabrication.onrender.com/guides/vacuum-adapter-fit-problems/)
-- [What's new](https://truepart-fabrication.onrender.com/whats-new/) ([Atom feed](https://truepart-fabrication.onrender.com/feed.xml))
-- [How to measure a part](https://truepart-fabrication.onrender.com/guides/how-to-measure-a-part/)
-- [Shop vac hose sizes by brand](https://truepart-fabrication.onrender.com/guides/shop-vac-hose-sizes/)
-- [Replacing a discontinued plastic part](https://truepart-fabrication.onrender.com/guides/replacing-a-discontinued-plastic-part/)
-- [Glossary](https://truepart-fabrication.onrender.com/glossary/)
+- [Hose and dust port size finder](https://tpf-seo-audit-temp.onrender.com/tools/hose-size-finder/)
+- [Adapter builder](https://tpf-seo-audit-temp.onrender.com/tools/adapter-builder/)
+- [Material picker](https://tpf-seo-audit-temp.onrender.com/tools/material-picker/)
+- [Hose and port size chart, one page per model](https://tpf-seo-audit-temp.onrender.com/sizes/)
+- [Inch to mm converter](https://tpf-seo-audit-temp.onrender.com/tools/inch-mm-converter/)
+- [Will it fit? compatibility checker](https://tpf-seo-audit-temp.onrender.com/tools/will-it-fit/)
+- [Adapter fit problems and fixes](https://tpf-seo-audit-temp.onrender.com/guides/vacuum-adapter-fit-problems/)
+- [What's new](https://tpf-seo-audit-temp.onrender.com/whats-new/) ([Atom feed](https://tpf-seo-audit-temp.onrender.com/feed.xml))
+- [How to measure a part](https://tpf-seo-audit-temp.onrender.com/guides/how-to-measure-a-part/)
+- [Shop vac hose sizes by brand](https://tpf-seo-audit-temp.onrender.com/guides/shop-vac-hose-sizes/)
+- [Replacing a discontinued plastic part](https://tpf-seo-audit-temp.onrender.com/guides/replacing-a-discontinued-plastic-part/)
+- [Glossary](https://tpf-seo-audit-temp.onrender.com/glossary/)
 
 ## Parts by brand
-- [DeWalt](https://truepart-fabrication.onrender.com/brands/dewalt/)
-- [Milwaukee](https://truepart-fabrication.onrender.com/brands/milwaukee/)
-- [RYOBI](https://truepart-fabrication.onrender.com/brands/ryobi/)
-- [RIDGID](https://truepart-fabrication.onrender.com/brands/ridgid/)
-- [Makita](https://truepart-fabrication.onrender.com/brands/makita/)
-- [Craftsman](https://truepart-fabrication.onrender.com/brands/craftsman/)
-- [Shop-Vac](https://truepart-fabrication.onrender.com/brands/shop-vac/)
-- [Vacmaster](https://truepart-fabrication.onrender.com/brands/vacmaster/)
-- [WEN](https://truepart-fabrication.onrender.com/brands/wen/)
-- [Shark](https://truepart-fabrication.onrender.com/brands/shark/)
-- [Prolux](https://truepart-fabrication.onrender.com/brands/prolux/)
-- [Samsung](https://truepart-fabrication.onrender.com/brands/samsung/)
-- [Hampton Bay](https://truepart-fabrication.onrender.com/brands/hampton-bay/)
+- [DeWalt](https://tpf-seo-audit-temp.onrender.com/brands/dewalt/)
+- [Milwaukee](https://tpf-seo-audit-temp.onrender.com/brands/milwaukee/)
+- [RYOBI](https://tpf-seo-audit-temp.onrender.com/brands/ryobi/)
+- [RIDGID](https://tpf-seo-audit-temp.onrender.com/brands/ridgid/)
+- [Makita](https://tpf-seo-audit-temp.onrender.com/brands/makita/)
+- [Craftsman](https://tpf-seo-audit-temp.onrender.com/brands/craftsman/)
+- [Shop-Vac](https://tpf-seo-audit-temp.onrender.com/brands/shop-vac/)
+- [Vacmaster](https://tpf-seo-audit-temp.onrender.com/brands/vacmaster/)
+- [WEN](https://tpf-seo-audit-temp.onrender.com/brands/wen/)
+- [Shark](https://tpf-seo-audit-temp.onrender.com/brands/shark/)
+- [Prolux](https://tpf-seo-audit-temp.onrender.com/brands/prolux/)
+- [Samsung](https://tpf-seo-audit-temp.onrender.com/brands/samsung/)
+- [Hampton Bay](https://tpf-seo-audit-temp.onrender.com/brands/hampton-bay/)
 
 ## Spanish
-- [Página en español](https://truepart-fabrication.onrender.com/es/)
+- [Página en español](https://tpf-seo-audit-temp.onrender.com/es/)
