@@ -1,49 +1,89 @@
 # True Part Fabrication
 
-> True Part Fabrication LLC makes compatible aftermarket replacement parts, custom parts, and small production runs in Modesto, California. Opening January 1, 2027. Ships anywhere in the United States. Phone (209) 554-4800.
+> True Part Fabrication LLC is a custom manufacturing shop in Modesto, California. It makes replacement and custom parts, multi-material parts, enclosures, small-batch runs, sheet metal parts, UV-printed signs and items, and DTF-printed apparel for businesses in the Central Valley, and ships anywhere in the United States. Opening January 1, 2027; quote requests are accepted now. Phone (209) 554-4800.
 
-Parts are plastic, made to order, and not genuine brand parts. We do not make safety-critical, pressurized, electrical, braking or steering, child-safety, medical, pool, code-compliance, or food-contact parts.
+## Key facts
 
-## Main pages
-- [Services](https://truepart-fabrication.onrender.com/services/): replacement parts, custom fabrication, electronics enclosures, small-batch manufacturing, multi-material parts, sheet metal parts, UV printing, DTF transfers, custom printing and branding
-- [Sheet metal parts](https://truepart-fabrication.onrender.com/services/sheet-metal-parts/): Custom laser-cut and formed steel, stainless, and aluminum brackets, plates, panels, and covers, designed in Modesto and paired with printed parts.
-- [Custom printing & branding](https://truepart-fabrication.onrender.com/services/custom-printing-branding/): Logo shirts, DTF transfers, UV-printed signs and tumblers, custom mouse pads, and promo items in small runs, printed and pressed in Modesto, CA.
-- [UV printing](https://truepart-fabrication.onrender.com/services/uv-printing/): Full-color UV printing on acrylic, wood, metal, glass, leather, and ceramic: custom signs, name plates, awards, and tumblers in small runs, in Modesto, CA.
-- [DTF transfers & apparel](https://truepart-fabrication.onrender.com/services/dtf-transfers/): Custom DTF transfers and direct-to-garment printing for crew shirts, hats, and bags in cotton, polyester, and blends. Small runs, printed in Modesto, CA.
-- [Multi-material parts](https://truepart-fabrication.onrender.com/services/multi-material-parts/): Parts that combine rigid and flexible materials or up to four colors in one print: built-in seals, soft grips, bumpers, and color-coded parts, made in Modesto.
-- [Compatible parts catalog](https://truepart-fabrication.onrender.com/parts/): 119 parts by brand and part number
-- [Pricing](https://truepart-fabrication.onrender.com/pricing/): how quotes are priced
-- [FAQ](https://truepart-fabrication.onrender.com/faq/)
-- [Terms of Service](https://truepart-fabrication.onrender.com/terms/)
+- Business: True Part Fabrication LLC, a custom manufacturing shop
+- Location: Modesto, California (Stanislaus County)
+- Opening date: January 1, 2027 (quote requests accepted now)
+- Service area: Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton, with on-site measuring; ships anywhere in the United States
+- What we make: Replacement and custom parts, multi-material parts, enclosures, small-batch runs, sheet metal parts, UV printing, DTF transfers, and custom branded items
+- Materials: PETG, ASA, TPU (85A to 95A), carbon-fiber nylon, PLA; steel, stainless, and aluminum sheet through a partner shop
+- Pricing: A written quote before any work; most business jobs run about $75 to $800 or more
+- Fit guarantee: If a part doesn't fit, we reprint it free
+- What we don't make: Safety-critical, load-bearing, pressurized, electrical, braking or steering, child-safety, medical, pool-safety, code-compliance, or food-contact parts
+- Compatible parts: Aftermarket parts made by us, not genuine brand parts; brand names show fit only
+- Contact: quote form at https://truepart-fabrication.onrender.com/quote/ · phone (209) 554-4800 · eBay store https://www.ebay.com/usr/truepartfabrication
 
-## Tools and guides
-- [Hose and dust port size finder](https://truepart-fabrication.onrender.com/tools/hose-size-finder/)
-- [Adapter builder](https://truepart-fabrication.onrender.com/tools/adapter-builder/)
-- [Material picker](https://truepart-fabrication.onrender.com/tools/material-picker/)
-- [Hose and port size chart, one page per model](https://truepart-fabrication.onrender.com/sizes/)
-- [Inch to mm converter](https://truepart-fabrication.onrender.com/tools/inch-mm-converter/)
-- [Will it fit? compatibility checker](https://truepart-fabrication.onrender.com/tools/will-it-fit/)
-- [Adapter fit problems and fixes](https://truepart-fabrication.onrender.com/guides/vacuum-adapter-fit-problems/)
-- [What's new](https://truepart-fabrication.onrender.com/whats-new/) ([Atom feed](https://truepart-fabrication.onrender.com/feed.xml))
-- [How to measure a part](https://truepart-fabrication.onrender.com/guides/how-to-measure-a-part/)
+## Services
+
+- [Replacement parts](https://truepart-fabrication.onrender.com/services/replacement-parts/): Discontinued and hard-to-find plastic parts measured, modeled, and remade.
+- [Custom fabrication](https://truepart-fabrication.onrender.com/services/custom-fabrication/): Custom brackets, mounts, jigs, fixtures, organizers, and prototypes.
+- [Multi-material parts](https://truepart-fabrication.onrender.com/services/multi-material-parts/): Rigid and flexible materials, or up to four colors, in one part.
+- [Electronics and enclosures](https://truepart-fabrication.onrender.com/services/electronics-enclosures/): Custom enclosures for circuit boards and low-voltage devices.
+- [Small-batch manufacturing](https://truepart-fabrication.onrender.com/services/small-batch-manufacturing/): Five to five hundred parts, no molds, no large minimums.
+- [Sheet metal parts](https://truepart-fabrication.onrender.com/services/sheet-metal-parts/): Laser-cut and formed steel, stainless, and aluminum brackets, plates, and covers.
+- [Custom printing and branding](https://truepart-fabrication.onrender.com/services/custom-printing-branding/): Logo shirts, mouse pads, and promo items in small runs.
+- [UV printing](https://truepart-fabrication.onrender.com/services/uv-printing/): Full-color printing on signs, name plates, awards, and tumblers.
+- [DTF transfers and apparel](https://truepart-fabrication.onrender.com/services/dtf-transfers/): DTF transfers and direct-to-garment printing for crew shirts, hats, and bags.
+
+## Industries
+
+- [Food processing](https://truepart-fabrication.onrender.com/industries/food-processing/): sensor mounts, brackets, guides, line-side holders (non-food-contact)
+- [Agriculture](https://truepart-fabrication.onrender.com/industries/agriculture/): clips, covers, spacers, mounts for growers and equipment dealers
+- [Warehouse and cold storage](https://truepart-fabrication.onrender.com/industries/warehouse-cold-storage/): label holders, scanner mounts, cable guides in cold-tolerant materials
+- [Industrial shops](https://truepart-fabrication.onrender.com/industries/industrial-shops/): jigs, fixtures, dust collection fittings
+- [For business](https://truepart-fabrication.onrender.com/business/)
+
+## Compatible parts catalog
+
+- [All compatible parts](https://truepart-fabrication.onrender.com/parts/): 119 parts by brand and part number (compatible aftermarket parts, not genuine brand parts)
+- [Craftsman parts](https://truepart-fabrication.onrender.com/brands/craftsman/)
+- [Dewalt parts](https://truepart-fabrication.onrender.com/brands/dewalt/)
+- [Hampton Bay parts](https://truepart-fabrication.onrender.com/brands/hampton-bay/)
+- [Makita parts](https://truepart-fabrication.onrender.com/brands/makita/)
+- [Milwaukee parts](https://truepart-fabrication.onrender.com/brands/milwaukee/)
+- [Prolux parts](https://truepart-fabrication.onrender.com/brands/prolux/)
+- [Ridgid parts](https://truepart-fabrication.onrender.com/brands/ridgid/)
+- [Ryobi parts](https://truepart-fabrication.onrender.com/brands/ryobi/)
+- [Samsung parts](https://truepart-fabrication.onrender.com/brands/samsung/)
+- [Shark parts](https://truepart-fabrication.onrender.com/brands/shark/)
+- [Shop Vac parts](https://truepart-fabrication.onrender.com/brands/shop-vac/)
+- [Vacmaster parts](https://truepart-fabrication.onrender.com/brands/vacmaster/)
+- [Wen parts](https://truepart-fabrication.onrender.com/brands/wen/)
+- [Part sets](https://truepart-fabrication.onrender.com/bundles/)
+
+## Guides and reference
+
 - [Shop vac hose sizes by brand](https://truepart-fabrication.onrender.com/guides/shop-vac-hose-sizes/)
-- [Replacing a discontinued plastic part](https://truepart-fabrication.onrender.com/guides/replacing-a-discontinued-plastic-part/)
-- [Glossary](https://truepart-fabrication.onrender.com/glossary/)
+- [How to measure a part for a replacement](https://truepart-fabrication.onrender.com/guides/how-to-measure-a-part/)
+- [How to replace a discontinued plastic part](https://truepart-fabrication.onrender.com/guides/replacing-a-discontinued-plastic-part/)
+- [Shop vac adapter fit problems](https://truepart-fabrication.onrender.com/guides/vacuum-adapter-fit-problems/)
+- [Hose and port size chart, one page per model](https://truepart-fabrication.onrender.com/sizes/)
+- [Glossary](https://truepart-fabrication.onrender.com/glossary/): materials, fits, and printing terms
+- [Materials](https://truepart-fabrication.onrender.com/materials/)
 
-## Parts by brand
-- [DeWalt](https://truepart-fabrication.onrender.com/brands/dewalt/)
-- [Milwaukee](https://truepart-fabrication.onrender.com/brands/milwaukee/)
-- [RYOBI](https://truepart-fabrication.onrender.com/brands/ryobi/)
-- [RIDGID](https://truepart-fabrication.onrender.com/brands/ridgid/)
-- [Makita](https://truepart-fabrication.onrender.com/brands/makita/)
-- [Craftsman](https://truepart-fabrication.onrender.com/brands/craftsman/)
-- [Shop-Vac](https://truepart-fabrication.onrender.com/brands/shop-vac/)
-- [Vacmaster](https://truepart-fabrication.onrender.com/brands/vacmaster/)
-- [WEN](https://truepart-fabrication.onrender.com/brands/wen/)
-- [Shark](https://truepart-fabrication.onrender.com/brands/shark/)
-- [Prolux](https://truepart-fabrication.onrender.com/brands/prolux/)
-- [Samsung](https://truepart-fabrication.onrender.com/brands/samsung/)
-- [Hampton Bay](https://truepart-fabrication.onrender.com/brands/hampton-bay/)
+## Free tools
 
-## Spanish
-- [Página en español](https://truepart-fabrication.onrender.com/es/)
+- [Hose and dust port size finder](https://truepart-fabrication.onrender.com/tools/hose-size-finder/)
+- [Will it fit? compatibility checker](https://truepart-fabrication.onrender.com/tools/will-it-fit/)
+- [Adapter builder](https://truepart-fabrication.onrender.com/tools/adapter-builder/)
+- [Part builder: brackets and plates in 3D, DXF/STL export](https://truepart-fabrication.onrender.com/tools/part-builder/)
+- [Material picker](https://truepart-fabrication.onrender.com/tools/material-picker/)
+- [Inch to mm converter](https://truepart-fabrication.onrender.com/tools/inch-mm-converter/)
+
+## Policies and help
+
+- [FAQ](https://truepart-fabrication.onrender.com/faq/)
+- [Pricing and how quotes work](https://truepart-fabrication.onrender.com/pricing/)
+- [How an order works](https://truepart-fabrication.onrender.com/process/)
+- [Terms of Service](https://truepart-fabrication.onrender.com/terms/)
+- [Privacy](https://truepart-fabrication.onrender.com/privacy/)
+- [Español](https://truepart-fabrication.onrender.com/es/)
+
+## Optional
+
+- [Full text of key pages](https://truepart-fabrication.onrender.com/llms-full.txt)
+- [Sitemap](https://truepart-fabrication.onrender.com/sitemap.xml)
+- [What's new feed](https://truepart-fabrication.onrender.com/feed.xml)

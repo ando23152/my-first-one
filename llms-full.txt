@@ -1,0 +1,1566 @@
+# True Part Fabrication: full text of key pages
+
+Source: https://truepart-fabrication.onrender.com/ · Updated 2026-12-24 · Short version: https://truepart-fabrication.onrender.com/llms.txt
+
+
+---
+
+URL: https://truepart-fabrication.onrender.com/about/
+
+About us
+
+# About True Part Fabrication
+
+True Part Fabrication is a California manufacturing and product development company. We combine technology, craftsmanship, and customer-focused service to make useful parts more accessible and reduce unnecessary replacement costs.
+
+Founded by three partners, we specialize in precision additive manufacturing, functional replacement parts, custom fabrication, and new product solutions. Over time we plan to grow into electronics, proprietary products, and advanced manufacturing.
+
+## Our team
+
+### Sales & quoting
+Your first contact for quotes, orders, and accounts.
+
+### Printing & operations
+Models parts in CAD, runs the printers, and checks every part for fit.
+
+### Founding partner
+One of the three partners who started True Part Fabrication.
+
+Company: True Part Fabrication LLC, a California company based in Modesto
+
+Opening: January 1, 2027. Quote requests welcome now; hours posted at opening
+
+In the shop: Enclosed additive manufacturing equipment, parts up to 300 mm, CAD modeling, precision measuring
+
+On site: Measuring at your location across Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton
+
+Guarantee: Free reprint if a part doesn't fit
+
+See more: Projects · Pricing · Services
+
+Outside our scope
+
+We don't make parts where a failure could hurt someone. If your part falls in one of these groups, we'll tell you and point you elsewhere.
+
+- Safety-critical, life-safety, or load-bearing parts
+- Pressurized or air-pressure parts
+- Electrical parts and housings
+- Automotive braking and steering
+- Child-safety, medical, and pool-safety items
+- Code-compliance parts and food-contact parts
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/
+
+# Custom manufacturing services in Modesto, CA.
+
+Custom parts, sheet metal, and custom printing for your business: replacement parts, custom fabrication, multi-material parts, enclosures, small-batch runs, laser-cut metal, UV printing, DTF transfers, and logo gear, all from our Modesto shop.
+
+## Our services
+Replacement parts
+
+### Discontinued, not done.
+Hard-to-find plastic parts for tools, shop vacuums, equipment, and household products, matched to the original or improved where it failed.
+Learn more →Custom fabrication
+
+### Built to your drawing.
+Mounts, brackets, jigs, fixtures, organizers, prototypes, and specialty components, modeled in CAD from your sketch, sample, or measurements.
+Learn more →Electronics and enclosures
+
+### Housings for what's next.
+Practical low-voltage devices, circuit-board products, and custom enclosures, each subject to appropriate testing and compliance.
+Learn more →Small-batch runs
+
+### Five or five hundred.
+Repeat production without molds or large minimums. We keep your part's model on file, so the next run matches the first.
+Learn more →Sheet metal parts
+
+### Cut, bent, and ready to bolt on.
+Laser-cut and formed steel, stainless, and aluminum brackets, plates, panels, and covers. We design the part in CAD, a precision partner shop cuts and bends it, and we can pair it with printed components. Non-load-rated, non-safety-critical parts only.
+Learn more →Custom printing & branding
+
+### Your logo, on your gear.
+Logo shirts for your crew, branded mouse pads, and promo items in small runs, pressed in our shop. No large minimums.
+Learn more →Multi-material parts
+
+### Rigid and flexible, in one part.
+Rigid and flexible sections, built-in seals and soft grips, and color-coded parts, up to four materials or colors in one print.
+Learn more →UV printing
+
+### Full color on hard goods.
+Full-color printing on acrylic, wood, metal, glass, and ceramic: signs, name plates, awards, and tumblers in small runs.
+Learn more →DTF transfers & apparel
+
+### Logos that wash and wear.
+DTF transfers and direct-to-garment printing for crew shirts, hats, and bags in cotton, polyester, and blends.
+Learn more →
+
+## One shop for the part, the bracket, and the logo
+True Part Fabrication designs and manufactures parts for businesses and households across the Central Valley. Most jobs start with a broken or missing part: we measure it, model it in CAD, and make it in an engineering-grade material. Others start with an idea, a drawing, or a production need that doesn't justify a mold.
+We serve Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton, with on-site measuring for parts that can't come off the machine, and we ship anywhere in the United States. Every job gets a written quote first, and if a part doesn't fit, we reprint it free.
+
+FAQ
+
+## Common questions
+
+**How do I get a quote?**
+Use the quote form. Describe the part, attach photos or files, and we'll reply with questions or a written quote.
+
+**How much do services cost?**
+Most business jobs run from about $75 to $800 or more, depending on size, material, and quantity. See how pricing works.
+
+**When do you open?**
+January 1, 2027. You can send quote requests now so your job is ready to start.
+
+## Ready to get a quote?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/replacement-parts/
+
+# Replacement parts: Discontinued, not done.
+
+Hard-to-find plastic parts for tools, shop vacuums, equipment, and household products, matched to the original or improved where it failed. Free reprint if it doesn't fit.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we make
+
+- Dust collection adapters and hose fittings
+- Vacuum nozzles, brushes, and attachments
+- Clips, covers, caps, and battery doors
+- Rollers, wheels, and glides
+- Handle end caps and trim pieces
+
+### How it works
+
+- Send the broken part, or photos with a ruler and the model number
+- We measure it and model it in CAD
+- You approve the material, price, and turnaround in writing
+- We print, check the fit, and deliver or ship
+
+### Good to know
+
+- Our parts are compatible aftermarket parts, not genuine brand parts
+- We fix the weak spot that made the original fail where we can
+- Not for safety-critical, pressurized, or electrical parts
+
+## Replacement plastic parts, made from your broken original
+When a clip, cover, knob, roller, or adapter breaks and the manufacturer no longer sells it, the usual answer is to replace the whole machine. We make the part instead. Send us the original, even in pieces, and we measure it with calipers, model it in CAD, and manufacture a replacement in an engineering-grade material chosen for where the part lives.
+Most replacement work is for plastic parts on shop vacuums, dust collection, tools, equipment, and fixtures. If the original failed at a thin wall or a stress point, we can thicken that spot so the new part outlasts the old one. Parts with a published size, like hose adapters, are listed in our compatible parts catalog; everything else is made to order.
+
+## What a replacement part costs and how long it takes
+Every job starts with a written quote that names the material, the price, and the turnaround before anything is made. Small single parts are at the low end; most business jobs run from about $75 to $800 or more, depending on size, material, and quantity. See how pricing works.
+Turnaround depends on whether the part has to be measured and modeled from scratch. Once your model is on file, reorders are faster and match the first part exactly. If a part doesn't fit, we reprint it free.
+
+FAQ
+
+## Common questions
+
+**Can you replace a discontinued plastic part?**
+Usually, if it's plastic and not safety-critical. Send the original part, even broken, or clear photos with a ruler and the equipment's model number. We measure it, model it, and make a new one. Our guide to replacing a discontinued plastic part covers your other options too.
+
+**Are 3D printed replacement parts as strong as the original?**
+Often, and sometimes stronger, when the material and print orientation are right. We use materials like PETG, ASA, and carbon-fiber nylon, and we'll tell you honestly if a printed part isn't right for your use.
+
+**What replacement parts won't you make?**
+Nothing where a failure could hurt someone: safety-critical, load-bearing, pressurized, electrical, braking or steering, child-safety, medical, pool-safety, or code-compliance parts, and no food-contact parts.
+
+**Do you only work locally?**
+We're in Modesto and serve Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton, with on-site measuring for parts that can't come off the machine. We also ship finished parts anywhere in the United States.
+
+Popular parts
+
+1-7/8 in. Floor Brush AttachmentReplaces DeWalt DXVA19-19001.25–2.5 in. Car Cleaning Accessory KitReplaces DeWalt DXVA13-0801Dust Extractor Accessory Kit (5-Piece)Replaces DeWalt DWV2759Dust Extractor for DCH263 SDS Plus D-HandleReplaces DeWalt DWH205DHDust Separator for Wet/Dry VacuumsReplaces DeWalt DXVCS0012-1/2 in floor brushReplaces Milwaukee 49-90-20022-1/2 in rocking utility nozzle w/ brushesReplaces Milwaukee 49-90-20392-1/2 in wet floor nozzleReplaces Milwaukee 49-90-20052-in-1 utility brushReplaces Milwaukee 49-90-2028
+Browse all 119 parts →
+
+Related
+
+Browse all compatible partsHose size finderClips and coversRollers and wheelsParts catalogShop vac hose sizes by brandReplacing a discontinued partDeWalt partsMilwaukee partsRYOBI partsShark parts
+
+Other services
+
+Custom fabrication
+
+### Built to your drawing.
+Electronics and enclosures
+
+### Housings for what's next.
+Small-batch runs
+
+### Five or five hundred.
+
+## Ready to get a quote?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/custom-fabrication/
+
+# Custom fabrication: Built to your drawing.
+
+Mounts, brackets, jigs, fixtures, organizers, prototypes, and specialty components, modeled in CAD from your sketch, sample, or measurements. Free reprint if it doesn't fit.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we make
+
+- Brackets and mounts for sensors, scanners, and tools
+- Jigs and fixtures for repeat cuts, drilling, and assembly
+- Organizers, trays, and holders shaped to your items
+- Prototypes to test fit and function before production
+
+### What to send
+
+- A sketch, drawing, or CAD file (STL, STEP)
+- Key measurements, or a sample part
+- Where it will be used: indoors, outdoors, heat, cold, chemicals
+- How many you need
+
+### Good to know
+
+- We'll recommend a material for your conditions
+- We keep your model on file for reorders
+- No load-bearing parts where a failure could hurt someone
+
+## Custom brackets, mounts, jigs, and fixtures for your shop
+Custom fabrication is for parts that don't exist yet: a bracket that holds a sensor where your line needs it, a drilling jig that makes every hole land in the same spot, a fixture that holds a part steady during assembly, or a tray cut to the exact shape of your tools. You bring the problem; we design the part in CAD, review it with you, and manufacture it in our Modesto shop.
+Send a sketch, a drawing, a STEP or STL file, a sample, or just the key measurements. We'll recommend a material for the conditions, from PETG for everyday shop parts to ASA for heat and sun and carbon-fiber nylon for stiff, strong parts. The largest single printed part is 300 mm on a side; bigger parts can be made in sections, and metal brackets and plates come from our sheet metal parts service.
+
+## Prototypes before you commit to production
+Rapid prototyping lets you test fit and function before paying for tooling or a large order. We make a prototype, you try it on the real equipment, and we adjust the model until it's right. When it works, the same model becomes your small-batch production run.
+
+FAQ
+
+## Common questions
+
+**What file types do you accept for custom parts?**
+STEP and STL are best, and most CAD formats work. A dimensioned sketch or a sample part is fine too; we'll model it.
+
+**Can I design a bracket myself?**
+Yes. The free part builder lets you start from a template or describe the part, see it in 3D, download DXF or STL, and request a quote.
+
+**How much does a custom jig or fixture cost?**
+It depends on size, material, and quantity. Most business jobs run from about $75 to $800 or more, and you get a written quote before anything is made.
+
+**Do you keep my design private?**
+Yes. Your drawings and models are used only for your job, and we keep the model on file so you can reorder.
+
+Related
+
+BracketsJigsFixturesPrototypesOrganizersMaterial pickerIndustrial shopsAgricultureHow to measure a part
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Electronics and enclosures
+
+### Housings for what's next.
+Small-batch runs
+
+### Five or five hundred.
+
+## Ready to get a quote?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/multi-material-parts/
+
+# Multi-material parts: Rigid and flexible, in one part.
+
+Parts made from up to four materials or colors in one print: a rigid body with a built-in flexible seal, soft-touch grips, bumpers and feet, and color-coded or labeled parts. No glue, no assembly.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we make
+
+- Adapters and cups with built-in soft seals
+- Handles and knobs with soft-touch grips
+- Housings with flexible bumpers and feet
+- Color-coded parts by line, size, or station
+- Parts with raised labels or part numbers in a second color
+
+### Materials
+
+- PETG, PCTG, and PLA for rigid sections
+- TPU from 85A (soft) to 95A (firm) for flexible sections
+- Carbon- and glass-fiber filled materials
+- Up to four materials or colors per part
+
+### Good to know
+
+- Largest multi-material part: 260 mm on a side
+- No glue lines to fail
+- Non-pressure seals only
+- Written quote first, free reprint if it doesn't fit
+
+## Multi-material and multi-color parts in one print
+Some parts need to be two things at once: stiff enough to hold their shape and soft enough to seal, grip, or cushion. Multi-material printing builds both into one part. A dust collection cup can have a rigid PETG body and a soft TPU sealing lip; a tool handle can have a firm core with a rubber-like grip; an enclosure can have flexible feet that don't slide.
+We can combine up to four materials or colors in a single part, switching between them layer by layer, including TPU in hardnesses from a soft 85A to a firm 95A. Because the materials bond as the part is built, there's no glue line to fail and no assembly step.
+
+## Color-coded and labeled parts
+Color does real work in a shop: a red fitting for one line and a blue one for another, size labels you can read at a glance, or a part number printed into the part in a contrasting color so it never wears off. Multi-color parts make that possible on small batches without paint or stickers.
+
+FAQ
+
+## Common questions
+
+**Can you make a part that's rigid and flexible?**
+Yes. We print the rigid and flexible sections in one part, for example a PETG adapter with a TPU seal, so there's nothing to glue.
+
+**How soft can the flexible sections be?**
+TPU from 85A, a soft, rubbery feel, to 95A, about as firm as a skateboard wheel.
+
+**Do you make gaskets and seals?**
+Yes, for non-pressure uses like dust seals, cushions, and bumpers. We don't make seals for pressurized systems.
+
+**How many colors can one part have?**
+Up to four materials or colors in a single part.
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Custom fabrication
+
+### Built to your drawing.
+Electronics and enclosures
+
+### Housings for what's next.
+Small-batch runs
+
+### Five or five hundred.
+Sheet metal parts
+
+### Cut, bent, and ready to bolt on.
+Custom printing & branding
+
+### Your logo, on your gear.
+
+## Ready to get a quote?
+Describe what you need and we'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/electronics-enclosures/
+
+# Electronics and enclosures: Housings for what's next.
+
+Practical low-voltage devices, circuit-board products, and custom enclosures, each subject to appropriate testing and compliance. Free reprint if it doesn't fit.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we make
+
+- Enclosures sized to a specific circuit board or device
+- Sensor housings and mounting cases
+- Prototype product housings
+- Cable strain reliefs, lids, and panel parts
+
+### What to send
+
+- Board or device dimensions
+- Where each connector, button, display, or vent goes
+- Indoor or outdoor use, and the temperature range
+- Quantity
+
+### Good to know
+
+- ASA for outdoor and sunny spots
+- Low-voltage electronics only
+- No mains-voltage housings or parts that must meet an electrical safety code
+
+## Custom enclosures that fit your board
+An off-the-shelf project box rarely fits a real product: the connectors land in the wrong place, the mounting holes don't line up, and there's no room for the cable. We design enclosures around your board and your parts, with standoffs at your hole pattern, cutouts for every connector, vents where heat builds up, and a lid that closes cleanly.
+Send the board's dimensions or CAD model, the connector locations, and where the device will live. For outdoor and hot locations we use ASA, which resists sun and heat; PETG works well indoors. Short runs of the same enclosure are made from one model, so every unit matches.
+
+## Low-voltage devices and PCB-based products
+Beyond the housing, we develop practical low-voltage electronic devices and circuit-board products. Each product is subject to appropriate testing and compliance for its use, and we'll tell you up front what that involves. We don't make parts for mains-voltage or safety-critical electrical systems.
+
+FAQ
+
+## Common questions
+
+**Can you make an enclosure for my circuit board?**
+Yes. Send the board dimensions or a CAD file, plus connector and mounting-hole locations, and we'll design the enclosure around it.
+
+**What material is best for an outdoor enclosure?**
+ASA, because it holds up to UV and heat. See the materials page for a comparison.
+
+**Can you make several of the same enclosure?**
+Yes. We keep the model on file and make small batches without molds or large minimums.
+
+Related
+
+EnclosuresASAPrototypesHeat limitsMaterial pickerHeat deflection temperatureUV resistancePricing
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Custom fabrication
+
+### Built to your drawing.
+Small-batch runs
+
+### Five or five hundred.
+
+## Ready to get a quote?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/small-batch-manufacturing/
+
+# Small-batch runs: Five or five hundred.
+
+Repeat production without molds or large minimums. We keep your part's model on file, so the next run matches the first. Free reprint if it doesn't fit.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### Good for
+
+- Parts you need in the tens or hundreds, not thousands
+- Products still changing, where a mold would lock you in
+- Spare parts kept on hand for a line or fleet
+- Bridge production while a mold is being made
+
+### How it works
+
+- We model the part once, or use your file
+- A first article is checked against your fit dimensions
+- The run is printed and checked
+- Reorder any time by part ID
+
+### Good to know
+
+- No tooling cost and no 1,000-unit minimum
+- Price per part drops with quantity
+- Repeat orders match the first run
+
+## Low volume manufacturing without tooling
+Injection molding makes sense at tens of thousands of parts. Below that, the mold costs more than the parts. Small-batch manufacturing fills the gap: we make five, fifty, or five hundred of the same part straight from the CAD model, with no mold to pay for and no 1,000-unit minimum.
+It suits spare parts you need on the shelf, brackets and fixtures for several stations, product runs for a small launch, and parts that change often enough that tooling would be wasted. Change the design between runs and the next batch simply uses the new model.
+
+## Repeat orders that match the first run
+We keep your part's model and material on file. When you need more, send one message, or use the reorder page, and the next run matches the last. Every batch is checked against the model before it ships, and our fit guarantee covers every part.
+
+FAQ
+
+## Common questions
+
+**What's the smallest batch you'll make?**
+There's no large minimum. A batch can be as small as a few parts.
+
+**How many parts can you make in one run?**
+Up to a few hundred is typical. Your written quote states the price per part and the turnaround for the quantity you need.
+
+**When should I switch to injection molding?**
+When you need many thousands of the same part and the design won't change. Until then, small-batch runs usually cost less overall.
+
+Related
+
+Small-batch manufacturingPricingReorder a partFor businessFood processingWarehouse & cold storage
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Custom fabrication
+
+### Built to your drawing.
+Electronics and enclosures
+
+### Housings for what's next.
+
+## Ready to get a quote?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/sheet-metal-parts/
+
+# Sheet metal parts: Cut, bent, and ready to bolt on.
+
+Laser-cut and formed steel, stainless, and aluminum brackets, plates, panels, and covers. We design the part in CAD, a precision partner shop cuts and bends it, and we can pair it with printed components. Non-load-rated, non-safety-critical parts only.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we make
+
+- Mounting brackets and angle brackets
+- Flat plates, gussets, and spacers
+- Panels and covers with cutouts
+- Metal bases paired with printed parts
+
+### What to send
+
+- A sketch, drawing, DXF, or STEP file
+- Material and thickness, if you know them
+- Hole sizes and bend dimensions
+- How many you need
+
+### Good to know
+
+- Design it yourself in the part builder
+- Steel, stainless, and aluminum
+- No load-rated or safety-critical parts
+
+## Custom sheet metal brackets without a minimum order
+Some parts need metal: a bracket that sits near heat, a plate that has to stay perfectly flat, or a cover that takes abuse. We design custom sheet metal parts in CAD from your sketch or measurements, send the flat pattern to a precision partner shop for laser cutting and bending, and deliver the finished part with any printed components it works with.
+You can also design simple brackets, plates, washers, gussets, and spacers yourself in the free part builder, see them in 3D, download a DXF, and send it for a quote.
+
+FAQ
+
+## Common questions
+
+**What metals can you supply?**
+Steel, stainless steel, and aluminum in common sheet thicknesses. Your quote lists the material and thickness.
+
+**Can I send my own DXF file?**
+Yes. A DXF flat pattern or a STEP model is ideal. A dimensioned sketch works too.
+
+**Do you make structural or load-rated metal parts?**
+No. We don't make load-rated or safety-critical parts.
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Custom fabrication
+
+### Built to your drawing.
+Multi-material parts
+
+### Rigid and flexible, in one part.
+Electronics and enclosures
+
+### Housings for what's next.
+Small-batch runs
+
+### Five or five hundred.
+Custom printing & branding
+
+### Your logo, on your gear.
+
+## Ready to get a quote?
+Describe what you need and we'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/custom-printing-branding/
+
+# Custom printing & branding: Your logo, on your gear.
+
+Logo shirts for your crew, DTF transfers, UV-printed signs, name plates and tumblers, custom mouse pads, and promo items in small runs, printed and pressed in our Modesto shop. No large minimums.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we print
+
+- Logo shirts, hats, and bags for your crew
+- DTF transfers and direct-to-garment prints
+- UV-printed signs, name plates, and awards
+- Tumblers, mugs, and bottles on the rotary
+- Custom mouse pads and coasters
+
+### What to send
+
+- Your logo file (vector or high-resolution image)
+- Item, sizes, colors, and quantity
+- Where the logo goes and how big
+- Your date, if there is one
+
+### Good to know
+
+- Small runs, no large minimums
+- A proof to approve before we print
+- Printed and pressed in Modesto
+- Pair it with parts from the same shop
+
+## Custom printing for local businesses, in small runs
+Most print shops want a large order before they'll put your logo on anything. We print small runs for local businesses: shirts for a crew of eight, custom mouse pads for the front office, name plates for every machine, or a batch of tumblers for a trade show. Send your logo, and we'll send a proof to approve before anything is printed.
+We print four ways, and we pick the one that suits the item: DTF transfers for shirts, hats, and bags in cotton, polyester, and blends; direct-to-garment printing for soft prints on cotton; UV printing straight onto acrylic, wood, metal, glass, leather, and ceramic, including tumblers and mugs on a rotary attachment; and dye sublimation for mouse pads, coasters, and polyester items, pressed on a 15 by 15 inch heat press.
+
+## Promo items and branded gear in one place
+Orders are printed and pressed in our Modesto shop, ready for pickup in Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton, or shipped anywhere in the United States. Because we also make parts, one shop can handle the bracket, the label on the machine, and the logo on the crew's shirts.
+
+FAQ
+
+## Common questions
+
+**What is the minimum order for custom shirts?**
+There's no large minimum. Small runs for a crew or office are what we're set up for.
+
+**Which printing method is best for my shirts?**
+DTF transfers work on cotton, polyester, and blends and hold fine detail. Direct-to-garment gives the softest feel on cotton. We'll recommend one in your quote.
+
+**Can you print a photo on a mouse pad?**
+Yes. Send a high-resolution image and we'll send a proof first.
+
+**What logo file should I send?**
+A vector file (SVG, PDF, or AI) is best. A high-resolution PNG works for most items.
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Custom fabrication
+
+### Built to your drawing.
+Multi-material parts
+
+### Rigid and flexible, in one part.
+Electronics and enclosures
+
+### Housings for what's next.
+Small-batch runs
+
+### Five or five hundred.
+Sheet metal parts
+
+### Cut, bent, and ready to bolt on.
+
+## Ready to get a quote?
+Describe what you need and we'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/uv-printing/
+
+# UV printing: Full color on hard goods.
+
+Full-color UV printing straight onto acrylic, wood, metal, glass, leather, and ceramic, plus tumblers, mugs, and bottles on a rotary attachment. Custom signs, name plates, labels, and awards in small runs.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we print
+
+- Custom acrylic and metal signs
+- Name plates, door plates, and equipment tags
+- Awards, plaques, and desk signs
+- Tumblers, mugs, and bottles
+- Branded promo items and gifts
+
+### What to send
+
+- Your artwork or logo (vector is best)
+- The item, or its material and size
+- Quantity, and one-off names if each is different
+- Indoor or outdoor use
+
+### Good to know
+
+- Gloss and matte varnish finishes
+- White ink for dark and clear materials
+- A proof before every run
+- Facility and safety signs welcome
+
+## UV printing service for signs, name plates, and promo items
+A UV printer jets ink onto the item itself and cures it instantly with ultraviolet light, so the print sits on the surface in sharp, full color, with no transfer, no screen, and no setup charge per color. It works on flat items like acrylic and aluminum signs, wood plaques, and leather patches, and, with a rotary attachment, on round items like tumblers, mugs, and bottles.
+White ink lets a design stand out on dark and clear materials, and gloss or matte varnish adds a finish you can see and feel. Because every piece prints from a file, a run of name plates can carry a different name or number on each one.
+
+## Signs and labels for your shop and facility
+Businesses use UV printing for door and office signs, equipment and machine tags, facility and safety signs, control-panel labels, and branded displays. Pair a printed sign with a custom bracket or mount or a sheet metal plate from the same shop.
+
+FAQ
+
+## Common questions
+
+**What materials can you UV print on?**
+Acrylic, wood, metal, glass, leather, and ceramic, plus many plastics. Round items like tumblers, mugs, and bottles print on the rotary attachment.
+
+**Is UV printing durable?**
+UV ink cures hard on contact and holds up well indoors. For outdoor signs, we'll recommend the material and finish in your quote.
+
+**Can each name plate have a different name?**
+Yes. Send a list of names or numbers and we'll set up a proof for the run.
+
+**Do you print on tumblers I already have?**
+Often, yes. Most common tumbler and mug sizes fit the rotary. Tell us the brand and size in your quote request.
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Custom fabrication
+
+### Built to your drawing.
+Multi-material parts
+
+### Rigid and flexible, in one part.
+Electronics and enclosures
+
+### Housings for what's next.
+Small-batch runs
+
+### Five or five hundred.
+Sheet metal parts
+
+### Cut, bent, and ready to bolt on.
+
+## Ready to get a quote?
+Describe what you need and we'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/services/dtf-transfers/
+
+# DTF transfers & apparel: Logos that wash and wear.
+
+Full-color DTF transfers and direct-to-garment printing for crew shirts, hoodies, hats, and bags. Works on cotton, polyester, and blends. Pressed for you, or ready for you to press.
+Request a quote →How pricing works
+
+## What we make and how it works
+
+### What we print
+
+- Crew and company shirts
+- Hoodies and jackets with your logo
+- Hats, bags, and aprons
+- Ready-to-press DTF transfers
+- Event and team shirts
+
+### What to send
+
+- Your logo or artwork (vector or high-resolution)
+- Garment, colors, and sizes
+- Print placement and size
+- Quantity and your date
+
+### Good to know
+
+- No large minimums
+- White ink built in for dark fabrics
+- Pressed on a commercial heat press
+- A proof before we print
+
+## Custom DTF transfers for shirts, hats, and bags
+DTF, short for direct-to-film, prints your design in full color onto a special film, bonds it with an adhesive powder, and heat-presses it onto the garment. It works on cotton, polyester, nylon, and blends, holds fine detail and small text, and has white ink built into every transfer, so logos stay bright on black and dark shirts without pretreatment.
+We press the transfers onto your shirts, or supply ready-to-press transfers if you'd rather apply them yourself. For the softest feel on cotton, direct-to-garment printing puts the ink straight into the fabric instead.
+
+## Crew shirts and company apparel in small runs
+Whether it's eight shirts for a new crew or a mix of sizes and colors for the whole company, there's no large minimum. Orders are pressed in Modesto, ready for pickup in Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton, or shipped anywhere in the United States. See all custom printing and branding options.
+
+FAQ
+
+## Common questions
+
+**What's the difference between DTF and DTG?**
+DTF prints onto film and is heat-pressed onto the garment; it works on almost any fabric. DTG prints straight into the fabric and gives the softest feel on cotton.
+
+**How long do DTF transfers last?**
+A well-pressed DTF transfer holds up to regular washing when the care instructions are followed: wash inside out and skip high dryer heat.
+
+**Can I buy transfers and press them myself?**
+Yes. We supply ready-to-press transfers with pressing instructions.
+
+**Is there a minimum order?**
+No large minimum. Small runs are what we're set up for.
+
+Other services
+
+Replacement parts
+
+### Discontinued, not done.
+Custom fabrication
+
+### Built to your drawing.
+Multi-material parts
+
+### Rigid and flexible, in one part.
+Electronics and enclosures
+
+### Housings for what's next.
+Small-batch runs
+
+### Five or five hundred.
+Sheet metal parts
+
+### Cut, bent, and ready to bolt on.
+
+## Ready to get a quote?
+Describe what you need and we'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/business/
+
+For business
+
+# Custom parts for business. Parts that keep the line running.
+
+When a plastic part breaks and the replacement is backordered, discontinued, or sold only in a 500-pack, we model it and print it, for businesses across the Modesto–Stockton corridor.
+
+## Industries we serve
+
+### Food processing
+Brackets, sensor mounts, guides, and line-side holders. Non-food-contact parts only.
+
+### Agriculture
+Equipment clips, covers, spacers, and mounts for growers and equipment dealers.
+
+### Warehouse & cold storage
+Label holders, scanner mounts, cable guides, and organizers in cold-rated materials.
+
+### Industrial shops
+Jigs, fixtures, dust collection fittings, and workflow aids built to your drawings.
+
+We come to you: On-site measuring for parts that can't come off the machine.
+
+Reorder in one message: Your part's model stays on file.
+
+Small batches, no tooling: No molds and no large minimums.
+
+Fit guarantee: If a part doesn't fit, we reprint it free.
+
+Typical business job
+$75 – $800+
+Depends on size, material, and quantity. Quoted in writing first.
+
+Start a business job
+
+- Send a photo of the broken part, with a ruler in the shot, and the machine's make and model
+- Get a written quote with material, price and turnaround
+- We make the part, check the fit, and ship it or you pick it up
+Request a quote → Download our one-page flyer (PDF)
+
+## A local parts shop for Central Valley businesses
+When a plastic part breaks, the options are usually bad: wait weeks for a backorder, buy a 500-pack to get one, or replace a working machine. We give you another option. We measure the part, on site if it can't come off the machine, model it, and make it in Modesto, with a written quote before work starts.
+We work with food processors, growers and equipment dealers, warehouses and cold storage, and industrial and fabrication shops in Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton. Your models stay on file, so spares and repeat orders match the first part, and small batches need no molds or large minimums.
+
+FAQ
+
+## Common questions
+
+**Can you invoice our business?**
+Yes. Every job gets a written quote, and business customers can reorder parts kept on file.
+
+**How fast can you replace a part?**
+Turnaround depends on whether the part needs to be measured and modeled. Your quote states it before work starts, and reorders are faster.
+
+**What parts won't you make?**
+Safety-critical, load-bearing, pressurized, electrical, braking or steering, child-safety, medical, pool-safety, code-compliance, and food-contact parts.
+
+---
+
+URL: https://truepart-fabrication.onrender.com/industries/food-processing/
+
+# Custom parts for food processing plants
+
+When a plastic bracket, guide, or sensor mount breaks on a processing line, waiting weeks for an OEM part means downtime. We make non-food-contact replacement and custom parts for food processing plants across the Central Valley.
+
+What we make
+
+- Sensor and photo-eye mounts
+- Line-side holders and organizers
+- Guides, spacers, and bumpers
+- Label and sign holders
+- Cable and hose management clips
+- Jigs for changeovers and setup
+
+Materials & limits
+Everything we make for food plants stays outside the food zone. Parts that touch food or drink need certified materials and finishes, so we don't make them, and we'll tell you if a part crosses that line.
+
+On-site measuring: For parts that can't come off the machine, anywhere from Stockton to Turlock.
+
+Written quote first: Material, price, and turnaround before we print.
+
+Reorders that match: Your model stays on file for the next run.
+
+Fit guarantee: If a part doesn't fit, we reprint it free.
+
+Typical business job
+$75 – $800+
+Depends on size, material, and quantity.
+
+Related terms
+Food-contact partsPETGFixtureSmall-batch manufacturing
+
+Related services and guides
+Custom fabricationSmall-batch manufacturingHow to measure a part
+
+Other industries
+AgricultureWarehouse & cold storageIndustrial shops
+
+## Keep the line moving when a plastic part breaks
+A cracked sensor bracket or a worn guide can stop a packing line, and the replacement is often backordered, discontinued, or sold only in bulk. We measure the broken part, on site if it can't come off the machine, model it, and make a replacement, often improved where the original failed.
+Typical parts include sensor and scanner mounts, photo-eye brackets, cable and hose guides, line-side holders for tools and labels, covers, and spacers. We make non-food-contact parts only, and we'll recommend a material for washdown areas, cold rooms, or heat.
+
+FAQ
+
+## Common questions
+
+**Do you make food-contact parts?**
+No. We make non-food-contact parts only, such as mounts, guides, holders, and covers away from product.
+
+**Can you measure a part on the machine?**
+Yes. We offer on-site measuring for plants in Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton.
+
+**Can you keep spares on file?**
+Yes. We keep every model on file, so you can reorder spares that match the original.
+
+## Have a part that keeps breaking?
+Send a photo or the part itself. We'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/industries/agriculture/
+
+# Custom parts for farms and agricultural equipment
+
+Growers, packers, and equipment dealers in Stanislaus and San Joaquin counties lose time to small plastic parts: covers, clips, spacers, and mounts that are discontinued or sold only in big assemblies. We model and print them in materials that handle sun, dust, and heat.
+
+What we make
+
+- Equipment covers and caps
+- Clips, spacers, and bushings
+- Sensor and monitor mounts
+- Hose and line organizers
+- Cab organizers and phone mounts
+- Labels, tags, and holders
+
+Materials & limits
+Outdoor and in-cab parts get ASA by default, so they hold up to UV and summer heat. We don't make pressurized, load-bearing, or safety-critical parts.
+
+On-site measuring: For parts that can't come off the machine, anywhere from Stockton to Turlock.
+
+Written quote first: Material, price, and turnaround before we print.
+
+Reorders that match: Your model stays on file for the next run.
+
+Fit guarantee: If a part doesn't fit, we reprint it free.
+
+Typical business job
+$75 – $800+
+Depends on size, material, and quantity.
+
+Related terms
+ASAUV resistanceHeat deflection temperatureReverse engineering
+
+Related services and guides
+Replacement partsCustom fabricationReplacing a discontinued part
+
+Other industries
+Food processingWarehouse & cold storageIndustrial shops
+
+## Hard-to-find plastic parts for ag equipment
+Older equipment keeps running long after its plastic parts go out of stock. We make replacement clips, covers, knobs, spacers, non-safety covers, and mounts for growers, packers, and equipment dealers across Stanislaus and San Joaquin counties.
+For parts in the sun and heat, we use ASA, which holds its shape and color outdoors. Send the original part or photos with a ruler, plus the equipment's make and model, and we'll reply with a written quote. Parts we make stay on file for the next season.
+
+FAQ
+
+## Common questions
+
+**What material holds up outdoors on farm equipment?**
+ASA is our usual choice for sun and heat. Carbon-fiber nylon works for stiff, strong parts. See the material picker.
+
+**Can dealers order parts for customers?**
+Yes. Equipment dealers can order one-off replacements or small batches of a part they keep running out of.
+
+**Do you make safety guards or load-bearing parts?**
+No. We don't make parts where a failure could hurt someone.
+
+## Have a part that keeps breaking?
+Send a photo or the part itself. We'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/industries/warehouse-cold-storage/
+
+# Custom parts for warehouses and cold storage
+
+Distribution centers and cold storage facilities run on small fixtures: scanner holsters, label holders, cable guides, and organizers. We make them to fit your racks, carts, and equipment, in materials that stay tough in the cold.
+
+What we make
+
+- Scanner and handheld holsters
+- Rack and bin label holders
+- Cable guides and cord wraps
+- Charging-station organizers
+- Cart and tote accessories
+- Door and dock bumpers
+
+Materials & limits
+PLA turns brittle in freezers, so cold-room parts get PETG or carbon-fiber nylon. Tell us the temperature range and we'll pick the material.
+
+On-site measuring: For parts that can't come off the machine, anywhere from Stockton to Turlock.
+
+Written quote first: Material, price, and turnaround before we print.
+
+Reorders that match: Your model stays on file for the next run.
+
+Fit guarantee: If a part doesn't fit, we reprint it free.
+
+Typical business job
+$75 – $800+
+Depends on size, material, and quantity.
+
+Related terms
+PETGPA-CFTPUSmall-batch manufacturing
+
+Related services and guides
+Custom fabricationSmall-batch manufacturingMaterial picker
+
+Other industries
+Food processingAgricultureIndustrial shops
+
+## Parts that hold up in the cold
+Ordinary plastics turn brittle in a freezer. For cold storage we choose materials that stay tough at low temperatures, and we design parts with thicker walls where they take knocks from pallets and carts. Common jobs include rack label holders, scanner and tablet mounts, cable guides, charger holders, and organizers for workstations.
+Because every part is made from a model, you can order one to test and then a batch for every aisle or dock door, with no mold and no large minimum.
+
+FAQ
+
+## Common questions
+
+**What material works in a freezer?**
+We pick a cold-tolerant material for freezer use and will tell you its limits in the quote. PLA isn't used for cold storage parts.
+
+**Can you make the same holder for every aisle?**
+Yes. That's a small-batch run from one model, and every piece matches.
+
+## Have a part that keeps breaking?
+Send a photo or the part itself. We'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/industries/industrial-shops/
+
+# Jigs, fixtures, and parts for industrial and fabrication shops
+
+Machine shops, fabricators, and maintenance teams use printed jigs, fixtures, and dust collection fittings to work faster and more consistently. We build them to your drawings or from the part you need to hold.
+
+What we make
+
+- Drilling and alignment jigs
+- Assembly and inspection fixtures
+- Dust collection adapters and fittings
+- Tool holders and shadow boards
+- Sensor covers and machine accessories
+- Prototype and fit-check parts
+
+Materials & limits
+Printed tooling is light, fast to make, and easy to revise. For high-wear or high-load tooling we use carbon-fiber nylon.
+
+On-site measuring: For parts that can't come off the machine, anywhere from Stockton to Turlock.
+
+Written quote first: Material, price, and turnaround before we print.
+
+Reorders that match: Your model stays on file for the next run.
+
+Fit guarantee: If a part doesn't fit, we reprint it free.
+
+Typical business job
+$75 – $800+
+Depends on size, material, and quantity.
+
+Related terms
+JigFixtureShop-vac hose sizesPA-CF
+
+Related services and guides
+Custom fabricationReplacement partsAdapter builderShop vac hose sizes by brand
+
+Other industries
+Food processingAgricultureWarehouse & cold storage
+
+## Jigs, fixtures, and dust collection fittings
+Shop-made jigs and fixtures cut setup time and make every part come out the same. We design them from your drawing or your part: drill guides, assembly fixtures, holding nests, router and saw jigs, and setup blocks. We also make dust collection fittings between hose, blast gate, and tool port sizes, using the measurements in our hose and port size chart.
+Metal brackets, plates, and covers come from our sheet metal parts service, so printed and metal parts can be designed together.
+
+FAQ
+
+## Common questions
+
+**Can you make a dust collection adapter between two sizes?**
+Yes, including 1-1/4, 1-7/8, 2-1/2, and 4 inch and common metric sizes. Try the adapter builder.
+
+**Do you work from my drawings?**
+Yes. Send a dimensioned drawing, a STEP file, or a sample part.
+
+## Have a part that keeps breaking?
+Send a photo or the part itself. We'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/process/
+
+How a job runs
+
+# How custom parts get made: from broken to built.
+
+Every job follows the same six steps, so you know what you're getting and what it costs before we print anything.
+
+## The six steps
+
+- 01
+### Tell us
+Send photos, the broken piece, a sketch, or the model number.
+
+- 02
+### We measure
+Calipers in the shop, or on site for parts that can't come off.
+
+- 03
+### We model
+Drawn in CAD, matched to the original or improved where it failed.
+
+- 04
+### You approve
+Material, price, and turnaround in writing before work starts.
+
+- 05
+### We print
+Printed, cleaned up, and checked against the fit dimensions.
+
+- 06
+### It fits
+Delivered or shipped. If it doesn't fit, we reprint it free.
+
+## What happens after you send a part
+Every job follows the same path. You describe the part and send the original, photos with a ruler, or a file. We measure it with calipers, or on site if it can't come off the machine, and model it in CAD. You get a written quote with the material, price, and turnaround, and nothing is made until you approve it.
+We then manufacture the part and check it against the model before it ships or is ready for pickup in Modesto. If it doesn't fit, we adjust the model and reprint it free. The model stays on file, so a reorder takes one message.
+
+FAQ
+
+## Common questions
+
+**Do I have to send the original part?**
+It's the best reference, even broken. Clear photos with a ruler and the equipment's model number work for many parts. See how to measure a part.
+
+**Is there a charge before I approve the quote?**
+No. You see the material, price, and turnaround in writing before anything is made.
+
+---
+
+URL: https://truepart-fabrication.onrender.com/pricing/
+
+# How pricing works
+
+Most business jobs run from about $75 to $800 or more. Every job gets a written quote with the material, price, and turnaround before we print anything, and every part is covered by our free-reprint fit guarantee.
+
+What sets the price
+
+## Six things we price on.
+
+Factor | How it affects your price |
+Size and print time | Bigger and taller parts take longer to print and use more material. Size is usually the biggest single factor. |
+Material | PETG and PLA cost least. ASA, TPU, and carbon-fiber nylon cost more and take more care to print. |
+Design work | A part we already have a model for costs least. Measuring and modeling a new part in CAD is a one-time charge. |
+Quantity | The design charge is paid once, so the price per part drops as quantity goes up. See small-batch manufacturing. |
+Fit precision | Tight press or snap fits may need a test print before the final part. |
+Turnaround | Standard turnaround is in your quote. Rush jobs that jump the queue cost more. |
+
+Typical jobs
+
+## Where common jobs usually land.
+Each is a rough guide within the $75 to $800+ range; your written quote is the real number.
+
+Low end of the range
+
+### One replacement part we already model
+A catalog part, such as a dust adapter or crevice tool, printed to order. No design charge.
+
+Low to middle of the range
+
+### One new part from a broken original
+Measure, model, and print one part, with a test fit if needed.
+
+Middle of the range
+
+### A custom bracket, jig, or fixture
+Modeled from your drawing or measurements, then printed in the right material.
+
+Middle to high of the range
+
+### A small-batch run of 25 to 500 parts
+One design charge, then a per-part price that drops with quantity.
+
+Save money
+
+## Ways to lower the cost.
+
+### Send the original
+The broken part, even in pieces, makes modeling faster than working from photos. See the measuring guide.
+
+### Order more at once
+The design charge is paid once. Ordering spares now is cheaper than a second order later.
+
+### Buy ready-made
+Some parts are already listed in our eBay store (opens in a new tab) at a fixed price. Repeat customers can reorder by part ID.
+
+## Ready to get a quote?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/materials/
+
+Materials & shop
+
+# Part materials, matched to where it lives.
+
+A sunny truck cab, a cold warehouse, or behind a hot motor. We choose the material for the job and recommend it in your quote.
+
+Material | Good for | Typical heat limit | Notes |
+
+PLA / PLA-CF | Prototypes, fit checks, indoor organizers | ≈ 55 °C | Stiff and accurate; not for heat or sun |
+
+PETG | Clips, brackets, everyday functional parts | ≈ 70 °C | Tough, slightly flexible, moisture resistant |
+
+ASA / ABS | Outdoor, sun-exposed, and enclosure parts | ≈ 90–100 °C | UV-stable (ASA); printed in an enclosed printer |
+
+PA-CF (nylon carbon) | Structural, wear, and high-load parts | ≈ 150 °C+ | Our strongest option for demanding applications |
+
+Heat limits are typical published ranges and vary by brand and print settings. See heat deflection temperature.
+
+Largest part
+300 × 300 × 300 mm
+Bigger parts can be printed in sections
+
+Design & measuring
+Shapr3D CAD, digital calipers
+Filament dried before every critical print
+
+## How we choose a material for your part
+The right material depends on where the part lives. PETG is our everyday choice: tough, a little flexible, and resistant to many shop chemicals. ASA handles sun and heat, so it's used for outdoor and engine-bay parts. TPU is rubber-like, for bumpers, seals, and grips. Carbon-fiber nylon is stiff and strong for brackets and fixtures. PLA is reserved for prototypes and indoor, low-heat parts.
+Tell us about heat, cold, sunlight, chemicals, and how much the part flexes or carries, and we'll recommend a material in your written quote. The material picker walks through the same questions.
+
+## Two materials in one part
+Some parts need a rigid body and a flexible edge. We can combine up to four materials or colors in one print, such as a PETG adapter with a built-in TPU seal, or TPU grips in hardnesses from 85A to 95A on a firm handle. See multi-material parts.
+
+FAQ
+
+## Common questions
+
+**What is the strongest material you use?**
+Carbon-fiber nylon is the stiffest and strongest for brackets and fixtures. The best choice still depends on heat and chemicals.
+
+**Which material is best outdoors?**
+ASA, because it resists UV and heat.
+
+**Is PLA good for replacement parts?**
+Only for indoor, low-heat parts and prototypes. It softens in a hot car or near equipment.
+
+---
+
+URL: https://truepart-fabrication.onrender.com/faq/
+
+# Frequently asked questions
+
+Quotes, pricing, turnaround, materials, and what we can and can't make.
+
+Filter questionsExpand all
+
+**When do you open?**
+We open January 1, 2027. You can send quote requests now, and we'll reply with questions or a written quote so your job is ready to start when we open.
+
+**What should I send to get a quote?**
+The original part is best, even if it's broken. If you can't send it, send clear photos from a few angles with a ruler or calipers in the shot, plus the make and model of the equipment and any part number you can find.
+Have a 3D file? Attach it. We accept STL, STEP, and most CAD formats.
+
+**How much does a part cost?**
+It depends on the part's size, the material, and how many you need. Most business jobs run from about $75 to $800 or more. Every job gets a written quote with the material, price, and turnaround before we print anything.
+
+**How long does it take?**
+Turnaround depends on whether the part needs to be measured and modeled from scratch or we already have the model. Your written quote states the turnaround before work starts. Repeat orders are faster because your model is already on file.
+
+**What if the part doesn't fit?**
+We reprint it free. Send us your measurements or the part, and we'll adjust the model and make it right. That's our fit guarantee.
+
+**Can you make a part from a photo?**
+Sometimes. Simple parts can be modeled from good photos with a measurement reference. Parts with precise fits, like hose adapters and clips, usually need the original or careful caliper measurements. See reverse engineering.
+
+**Are printed parts as strong as the original?**
+Often, yes, and sometimes stronger, if the material and print orientation are right. We choose materials like PETG, ASA, or carbon-fiber nylon for the job and can thicken the spot where the original failed. We'll tell you honestly if a printed part isn't a good fit for your use.
+
+**What parts won't you make?**
+We don't make parts where a failure could hurt someone: safety-critical, load-bearing, pressurized, electrical, braking or steering, child-safety, medical, pool-safety, or code-compliance parts. We also don't make food-contact parts.
+
+**Do you make repeat orders and small batches?**
+Yes. We keep your part's model on file, so reorders match the first run. Five or five hundred, with no molds and no large minimums. See small-batch manufacturing.
+
+**Where are you located, and do you ship?**
+We're in Modesto, California, and serve Modesto, Ceres, Turlock, Manteca, Tracy, and Stockton, including on-site measuring for parts that can't come off the machine. We also ship anywhere in the United States.
+
+**Are your parts genuine brand parts?**
+No. They're compatible aftermarket parts that we design and make. Brand names and part numbers are used only to show what a part fits.
+
+**Can I buy parts without a quote?**
+Some ready-made parts are available in our eBay store (opens in a new tab). Everything else is made to order.
+
+**Can you replace a discontinued plastic part?**
+Usually, if it's plastic and not safety-critical. Send the original part, even broken, or photos with a ruler and the model number. We measure it, model it, and make a new one. See how to replace a discontinued part for other options too.
+
+**Do you make shop vac and dust collection adapters?**
+Yes. We make adapters between hose, wand, and dust port sizes, including 1-1/4, 1-7/8, 2-1/2, and 4 inch and common metric sizes. Look up your sizes in the hose size finder or request one with the adapter builder.
+
+**Do you print logos on shirts, signs, and tumblers?**
+Yes. We print logo shirts with DTF transfers and direct-to-garment printing, UV-print signs, name plates, awards, and tumblers, and make custom mouse pads, all in small runs. See custom printing & branding.
+
+**Can you make one part that's both rigid and flexible?**
+Yes. We print rigid and flexible materials, or up to four colors, in a single part, like an adapter with a built-in soft seal. See multi-material parts.
+
+**What materials do you use?**
+Mostly PETG for everyday parts, ASA for outdoor and hot spaces, TPU for flexible parts, and carbon-fiber nylon for stiff, strong parts. The material picker compares them.
+
+## Still have a question?
+Describe your part and we'll reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/guides/shop-vac-hose-sizes/
+
+# Shop vac hose sizes by brand
+
+The common wet/dry vac hose sizes, what they actually measure, and which sizes each major brand uses, from our size finder data.
+
+Use this often? Bookmark it so it's one click away next time.Add to home screenOpen on your phone
+
+## The three common sizes
+Most wet/dry vacuums use one of three nominal hose sizes: 1-1/4 inch on small and handheld vacs, 1-7/8 inch on mid-size vacs, and 2-1/2 inch on large shop vacs. Woodworking dust collectors step up to 4 inch. Some brands, especially for dust extractors and commercial vacuums, use metric sizes such as 32, 35, or 38 mm.
+The size names are nominal. A "2-1/2 inch" hose does not measure exactly 2.5 inches anywhere, and actual cuff and port diameters differ between brands. That is why a "universal" adapter often fits loosely or not at all. See shop vac hose sizes in the glossary.
+
+## Sizes by brand
+These are the vacuum and hose sizes in our size finder, which covers 115 vacs, collectors and hoses. Use the finder to check your exact model before buying an adapter or accessory.
+
+Brand | Hose and vac sizes listed | Size finder |
+DeWalt | 1-7/8 in · 47.6 mm 2-1/2 in · 63.5 mm  | Look up a model |
+Milwaukee | 1-1/4 in · 31.8 mm 36 mm · 1.42 in 1-7/8 in · 47.6 mm 2-1/2 in · 63.5 mm  | Look up a model |
+RYOBI | 1-1/4 in · 31.8 mm 1-3/8 in · 34.9 mm 1-7/8 in · 47.6 mm  | Look up a model |
+RIDGID | 1-7/8 in · 47.6 mm 2-1/2 in · 63.5 mm  | Look up a model |
+Makita | 1 in · 25.4 mm 1-1/4 in · 31.8 mm  | Look up a model |
+Craftsman | 1-1/4 in · 31.8 mm 1-7/8 in · 47.6 mm 2-1/2 in · 63.5 mm  | Look up a model |
+Shop-Vac | 1-1/4 in · 31.8 mm 1-1/2 in · 38.1 mm 1-7/8 in · 47.6 mm 2-1/2 in · 63.5 mm  | Look up a model |
+Vacmaster | 1-1/4 in · 31.8 mm 1-7/8 in · 47.6 mm 2-1/2 in · 63.5 mm  | Look up a model |
+WEN | 1-1/4 in · 31.8 mm 2-1/2 in · 63.5 mm 4 in · 101.6 mm  | Look up a model |
+Shark | 1-1/4 in · 31.8 mm  | Look up a model |
+Prolux | 32 mm · 1.26 in 38 mm · 1.50 in 1-1/2 in · 38.1 mm  | Look up a model |
+
+## How to measure your hose or port
+Measure across the end with calipers if you have them, or a ruler with millimeter marks. For a hose cuff that slides into something, measure the outside. For a port that a hose slides over, measure the outside of the port; if the hose slides into it, measure the inside. Note whether the end is straight or tapered, and measure both ends of a taper. The measuring guide walks through it with photos.
+
+## Connecting two different sizes
+A step adapter has several diameters and can be cut down to fit, which works for a quick fix. A custom adapter is sized to the exact hose and port you own, so it fits snugly on both without tape. The adapter builder lets you pick both ends and request one, and fit types explains slip and press fits.
+
+## Compatible parts by size
+Our parts catalog lists compatible adapters, nozzles, brushes, and separators by brand and part number, each with its connection size where we know it.
+
+Published October 2026 by True Part Fabrication, Modesto, California.
+
+## Need a part made?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/guides/how-to-measure-a-part/
+
+# How to measure a part for a replacement
+
+Eight steps to photograph and measure a broken or discontinued part so it can be modeled and manufactured. No special tools needed, though digital calipers help.
+
+Use this often? Bookmark it so it's one click away next time.Add to home screenOpen on your phone
+
+-
+## Gather what you have
+The original part is the best reference, even broken. You'll also want:
+
+- Digital calipers if you have them, or a ruler with millimeter marks
+- Your phone camera
+- The make and model of the equipment the part came from
+
+-
+## Photograph it with a scale
+Lay the part on a plain, light background with a ruler beside it. Shoot straight on from the front, side, and top, plus a close-up of anything that clips, threads, or slides into something else.
+
+-
+## Measure the critical fits
+Critical fits are the surfaces that touch another part: hose cuffs, shafts, holes, slots, and snap clips. Measure each one three times and write down the average.
+
+- Use the outside jaws for outside diameters (OD)
+- Use the inside jaws for holes and inside diameters (ID)
+- Don't squeeze soft or rubbery parts; touch the jaws lightly
+
+-
+## Measure hole spacing
+For mounting holes, measure center to center. The easy way is to measure edge to edge across two holes, then add one hole diameter.
+
+-
+## Get the overall size and thickness
+Measure the overall length, width, and height, and the thickness of walls and tabs. These don't need to be exact, but they help us check the model.
+
+-
+## Measure what it connects to
+If the part plugs into something, measure that too: the port, the hose end, or the rail. For dust adapters, measure the outside of the hose cuff and the inside or outside of the tool port. Check the hose size finder for published sizes.
+
+-
+## Note how it's used
+Tell us where the part lives and what it does: indoors or outdoors, heat, load, how many you need, and where the original failed. Not sure which material fits? Try the material picker.
+
+-
+## Send it to us
+Attach your photos and measurements to a quote request. If something's missing, we'll ask. If the finished part doesn't fit, we reprint it free.
+
+### Why accuracy matters
+Printed parts are made to your numbers. See how tolerance and fit types affect the result.
+
+### Can't measure it?
+Send the part. We'll reverse engineer it in the shop or measure on site nearby.
+
+### Have a file already?
+Attach an STL, STEP, or CAD file and we'll check it before printing.
+
+## Ready to send it?
+Attach your photos and measurements to a quote request. We reply with questions or a written quote.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/guides/replacing-a-discontinued-plastic-part/
+
+# How to replace a discontinued plastic part
+
+Five ways to find or replace a plastic part the manufacturer no longer sells, from tracking the part number to having it remade.
+
+## 1. Find the exact part number
+Look for a number molded into the part, or find it in the parts diagram in the owner's manual or on the maker's website. Search with the equipment's model number, not just the brand. A part number is the fastest way to find a replacement, and it is the first thing a parts counter or a fabricator will ask for.
+
+## 2. Check for a newer replacement
+Manufacturers often replace an old part number with a new one (a "superseded" part) that fits the same machine. A dealer or authorized parts distributor can look this up. If the part is only sold inside a large, expensive assembly, ask whether the small piece is sold separately.
+
+## 3. Look for used or surplus parts
+Online marketplaces, repair shops, and salvage dealers often have parts from retired machines. Check the part number and condition carefully. Our own eBay store (opens in a new tab) lists some ready-made parts.
+
+## 4. Consider a compatible aftermarket part
+An aftermarket part is made by another company to fit the same equipment. For plastic parts such as adapters, clips, covers, caps, nozzles, and rollers, a well-made aftermarket part can match the original and is sometimes stronger where the original failed. Browse our compatible parts catalog by brand or part number.
+
+## 5. Have it remade from the original
+When there is no replacement at all, a broken part can be measured and rebuilt in CAD, then made in a material suited to the job. This is called reverse engineering. Send the original part, even in pieces, or clear photos with a ruler in the frame and the equipment's model number. The measuring guide shows what to send.
+
+## When not to replace it yourself
+Some parts should only be replaced with genuine, certified parts: anything safety-critical, pressurized, load-bearing, electrical, or part of a braking or steering system, and anything that touches food or is used for medical or child-safety purposes. We don't make those parts. See what we won't make.
+
+Published October 2026 by True Part Fabrication, Modesto, California.
+
+## Need a part made?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/guides/vacuum-adapter-fit-problems/
+
+# Shop vac adapter fit problems and fixes
+
+Loose, tight, won't lock, or leaking: what causes each fit problem between hoses, ports and accessories, and how to fix it.
+
+## It's loose or falls off
+The male end is a little too small for the female end. Measure both: the outside of the part that slides in and the inside of the part that slides over (OD and ID). Tape is a short-term fix; it peels and leaks. A cuff sized to your exact port, or a flexible TPU sleeve, holds properly.
+
+## It won't go on
+The parts may be the same nominal size but different real diameters, or one end is tapered the wrong way. Don't force it; plastic cracks. Measure both ends at the tip and the base, and compare them with the inch–mm converter.
+
+## It fits but won't lock
+Brands use different locking ends. A same-size accessory from another brand will often slide on but not lock. That's fine for light use; for a secure joint, use an adapter with the right lock on one side and a friction fit on the other.
+
+## It leaks suction
+Gaps at a joint waste suction and spread fine dust. Check for a cracked cuff, a worn friction fit, or a step adapter used between steps. A step adapter only seals well at the step that matches your port.
+
+## Two different sizes
+Use Will it fit? to compare two models, then the adapter builder to request an adapter sized to both. Common sizes are listed in the size chart.
+
+## When not to adapt
+Adapters are for vacuum and dust collection connections. We don't make pressurized, electrical or safety-critical fittings; see what we won't make.
+
+Published October 2026 by True Part Fabrication, Modesto, California.
+
+## Need a part made?
+Describe your part and we'll reply with questions or a written quote. Free reprint if it doesn't fit.
+Request a quote →
+
+---
+
+URL: https://truepart-fabrication.onrender.com/terms/
+
+# Terms of Service
+
+The plain-language terms for quotes, orders, and our fit guarantee.
+
+## About these terms
+These terms apply to quotes, orders, and parts from True Part Fabrication LLC ("we," "us"), a California company in Modesto. By sending a quote request or placing an order, you agree to them. Your written quote may add details for a specific job; if the quote and these terms differ, the quote controls for that job.
+
+## Quotes and orders
+Every job starts with a written quote that states the part, material, quantity, price, and estimated turnaround. Work begins after you approve the quote.
+Turnaround times are estimates. We'll tell you promptly if a job will take longer than quoted.
+Payment terms, including any deposit, are stated in your quote.
+
+## Online orders
+Some parts can be bought online at a listed price. Online ordering is available only for parts with a confirmed fit for the models listed on the part page.
+Prices are in US dollars. Shipping and any sales tax are shown before you pay. Payment is processed by Stripe; we don't receive or store your full card number.
+Online orders are made to order. We'll email you if we can't make a part as ordered, and refund that part in full.
+You can cancel an online order for a full refund until we start making it. After that, the fit guarantee below applies.
+
+## Aftermarket parts
+Our parts are aftermarket parts that we design and make. They are not original manufacturer (OEM) parts. Brand names and part numbers are used only to describe fit. We are not affiliated with or endorsed by any brand we mention.
+Using an aftermarket part may affect a manufacturer's warranty on your equipment. Check your warranty before installing one.
+
+## Parts we don't make
+We don't make parts where a failure could hurt someone, including safety-critical, life-safety, or load-bearing parts; pressurized or air-pressure parts; electrical parts and housings; automotive braking or steering parts; child-safety, medical, or pool-safety items; code-compliance parts; and parts that contact food or drink.
+We may decline any job, and we'll tell you why.
+
+## Your information and designs
+You're responsible for the accuracy of the measurements, photos, drawings, and files you send, and for describing how the part will be used.
+By sending us a part, drawing, or file, you confirm you have the right to have it reproduced or modified for your own use. We keep your part's model on file so we can reprint it for you; we don't sell it or make it for others without your permission.
+
+## Fit guarantee
+If a part we make doesn't fit the equipment described in your quote, tell us within 30 days of delivery. Send your measurements or the part, and we'll adjust the model and reprint it at no charge.
+The fit guarantee covers fit. It doesn't cover parts used outside the conditions described in your quote (for example, higher heat or load), parts that were modified after delivery, or problems caused by incorrect measurements or information you provided. In those cases we'll quote a corrected part.
+
+## Intended use
+You're responsible for confirming that a part is suitable for your equipment and use, and for installing it correctly. Additively manufactured (3D-printed) parts have different properties from molded parts; we'll recommend a material, but final suitability is your decision.
+
+## Limitation of liability
+To the extent the law allows, our total liability for any part or job is limited to the amount you paid for it, and we aren't liable for indirect or consequential losses such as downtime or lost profits. Nothing in these terms limits rights you have under law that can't be waived.
+
+## Governing law
+These terms are governed by the laws of the State of California.
+
+## Changes and contact
+We may update these terms. The version in effect when you approve a quote applies to that job. Questions about these terms: use the email link in the quote section of our home page.
+
+Last updated October 2026.
