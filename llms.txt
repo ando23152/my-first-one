@@ -5,7 +5,12 @@
 Parts are plastic, made to order, and not genuine brand parts. We do not make safety-critical, pressurized, electrical, braking or steering, child-safety, medical, pool, code-compliance, or food-contact parts.
 
 ## Main pages
-- [Services](https://tpf-seo-audit-temp.onrender.com/services/): replacement parts, custom fabrication, electronics enclosures, small-batch manufacturing
+- [Services](https://tpf-seo-audit-temp.onrender.com/services/): replacement parts, custom fabrication, electronics enclosures, small-batch manufacturing, multi-material parts, sheet metal parts, UV printing, DTF transfers, custom printing and branding
+- [Sheet metal parts](https://tpf-seo-audit-temp.onrender.com/services/sheet-metal-parts/): Custom laser-cut and formed steel, stainless, and aluminum brackets, plates, panels, and covers, designed in Modesto and paired with printed parts.
+- [Custom printing & branding](https://tpf-seo-audit-temp.onrender.com/services/custom-printing-branding/): Logo shirts, DTF transfers, UV-printed signs and tumblers, custom mouse pads, and promo items in small runs, printed and pressed in Modesto, CA.
+- [UV printing](https://tpf-seo-audit-temp.onrender.com/services/uv-printing/): Full-color UV printing on acrylic, wood, metal, glass, leather, and ceramic: custom signs, name plates, awards, and tumblers in small runs, in Modesto, CA.
+- [DTF transfers & apparel](https://tpf-seo-audit-temp.onrender.com/services/dtf-transfers/): Custom DTF transfers and direct-to-garment printing for crew shirts, hats, and bags in cotton, polyester, and blends. Small runs, printed in Modesto, CA.
+- [Multi-material parts](https://tpf-seo-audit-temp.onrender.com/services/multi-material-parts/): Parts that combine rigid and flexible materials or up to four colors in one print: built-in seals, soft grips, bumpers, and color-coded parts, made in Modesto.
 - [Compatible parts catalog](https://tpf-seo-audit-temp.onrender.com/parts/): 119 parts by brand and part number
 - [Pricing](https://tpf-seo-audit-temp.onrender.com/pricing/): how quotes are priced
 - [FAQ](https://tpf-seo-audit-temp.onrender.com/faq/)
