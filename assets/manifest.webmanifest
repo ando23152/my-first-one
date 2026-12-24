@@ -19,5 +19,58 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
+ ],
+ "id": "../",
+ "lang": "en-US",
+ "categories": [
+  "business",
+  "productivity",
+  "utilities"
+ ],
+ "shortcuts": [
+  {
+   "name": "Request a quote",
+   "short_name": "Quote",
+   "url": "../quote/",
+   "icons": [
+    {
+     "src": "img/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Hose size finder",
+   "short_name": "Hose sizes",
+   "url": "../tools/hose-size-finder/",
+   "icons": [
+    {
+     "src": "img/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Tumbler wrap calculator",
+   "short_name": "Tumbler wrap",
+   "url": "../tools/tumbler-wrap-calculator/",
+   "icons": [
+    {
+     "src": "img/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "All free tools",
+   "short_name": "Tools",
+   "url": "../tools/",
+   "icons": [
+    {
+     "src": "img/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
  ]
 }

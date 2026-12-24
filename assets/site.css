@@ -9,3 +9,9 @@
 .brand img{height:56px}
 @media (max-width:900px){.brand img{height:52px}}
 @media (max-width:420px){.brand img{height:46px}}
+
+/* imp-1224: new tools, tools hub, print */
+.tool-out{font-size:1.05rem;color:var(--muted);padding:12px 0;line-height:1.7}.tool-out b{color:var(--ink)}
+.tw-fig svg,#gs-fig svg{color:var(--muted)}
+.xform .full{grid-column:1/-1}
+@media print{.skip,.bm-hint,noscript,.tool-out+.acts2,.acts2 .tbtn{display:none!important}.tool-out{color:#000!important}.tool-out b{color:#000!important}#gs-fig rect[fill]{fill:#999!important}}

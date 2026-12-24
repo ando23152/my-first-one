@@ -2,7 +2,7 @@
 <html lang="en" data-tpf-theme="black">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Request a Quote for a Custom Part | True Part Fabrication</title>
 <meta name="description" content="Describe your part and get a written quote with material, price, and turnaround. Free reprint if it doesn&#x27;t fit.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://truepart-fabrication.onrender.com/assets/img/og-image.jpg?v=9">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="True Part Fabrication logo over custom manufactured parts">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Request a Quote for a Custom Part | True Part Fabrication"><meta name="twitter:description" content="Describe your part and get a written quote with material, price, and turnaround. Free reprint if it doesn&#x27;t fit."><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070708">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png?v=9">
 <link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png?v=9">
@@ -24,8 +24,9 @@
 <link rel="manifest" href="../assets/manifest.webmanifest">
 <link rel="preload" href="../assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=17">
+<link rel="stylesheet" href="../assets/site.css?v=18">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://truepart-fabrication.onrender.com/"}, {"@type": "ListItem", "position": 2, "name": "Request a quote", "item": "https://truepart-fabrication.onrender.com/quote/"}]}</script>
+<link rel="search" type="application/opensearchdescription+xml" title="True Part Fabrication" href="/opensearch.xml">
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -67,7 +68,7 @@
 <div class="f"><label for="q-co">Company (optional)</label><input id="q-co" autocomplete="organization" placeholder="Diaz Farm Supply"></div>
 <div class="f"><label for="q-contact">Email or phone</label><input id="q-contact" placeholder="jordan@example.com"></div>
 <div class="f"><label for="q-type">Type of work</label>
-<select id="q-type"><option>Replacement part</option><option>Custom part or prototype</option><option>Sheet metal part</option><option>Electronics / enclosure</option><option>Small-batch production</option><option>Not sure yet</option></select></div>
+<select id="q-type"><option>Replacement part</option><option>Custom part or prototype</option><option>Sheet metal part</option><option>Electronics / enclosure</option><option>Small-batch production</option><option>Multi-material part</option><option>UV printing (signs, plates, tumblers)</option><option>DTF transfers &amp; apparel</option><option>Custom printing &amp; branding</option><option>Not sure yet</option></select><span class="q-hint" id="q-hint" aria-live="polite" style="font:400 .85rem var(--f-body);text-transform:none;letter-spacing:0;color:var(--faint)"></span></div>
 <div class="f"><label for="q-qty">Quantity</label><input id="q-qty" inputmode="numeric" value="1"></div>
 <div class="f"><label for="q-when">Needed by</label><input id="q-when" type="date"></div>
 <div class="f full"><label for="q-desc">Describe the part</label><textarea id="q-desc" placeholder="Example: The hose cuff on our 16-gallon shop vac cracked where it locks into the tank. 2-1/2 in. hose. I still have the broken piece."></textarea></div>
@@ -120,5 +121,6 @@ var f=document.getElementById('qf'),out=document.getElementById('q-out'),txt=doc
 </div>
 </footer>
 <script src="../assets/site.js?v=15" defer></script>
+<!--imp-1224--><script>document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('q-type'),hn=document.getElementById('q-hint');if(!s)return;var K={"replace": "Replacement part", "custom": "Custom part or prototype", "sheet": "Sheet metal part", "enclosure": "Electronics / enclosure", "batch": "Small-batch production", "multi": "Multi-material part", "uv": "UV printing (signs, plates, tumblers)", "dtf": "DTF transfers & apparel", "brand": "Custom printing & branding"},T={"Replacement part": "Tell us the make and model, what broke, and attach photos with a ruler in the shot.", "Custom part or prototype": "Attach a sketch, drawing, or CAD/STL file, and the key dimensions that have to be right.", "Sheet metal part": "Give the material and thickness if you know them, overall size, hole sizes, and bend locations.", "Electronics / enclosure": "List the board size, connectors and cutouts, mounting method, and indoor or outdoor use.", "Small-batch production": "Give the quantity, how often you reorder, and attach a sample or file of the part.", "Multi-material part": "Say which areas need to be rigid and which flexible (seals, grips, bumpers), or which colors go where.", "UV printing (signs, plates, tumblers)": "Say what we print on (acrylic, wood, metal, tumbler), the size, quantity, and attach your artwork.", "DTF transfers & apparel": "List garments, colors, sizes and quantities per size, print placement, and attach your logo.", "Custom printing & branding": "Tell us the items (shirts, signs, mouse pads, labels), quantities, and attach your logo.", "Not sure yet": "Describe the problem you're trying to solve. We'll suggest the right process."};try{var k=new URLSearchParams(location.search).get('type');if(k&&K[k]){s.value=K[k];s.dispatchEvent(new Event('change',{bubbles:true}))}}catch(e){}function hint(){hn.textContent=T[s.value]||''}s.addEventListener('change',hint);hint()})</script>
 </body>
 </html>

@@ -1564,3 +1564,39 @@ These terms are governed by the laws of the State of California.
 We may update these terms. The version in effect when you approve a quote applies to that job. Questions about these terms: use the email link in the quote section of our home page.
 
 Last updated October 2026.
+
+## Printing tools and guides
+- [Tumbler wrap calculator](https://truepart-fabrication.onrender.com/tools/tumbler-wrap-calculator/): Free tumbler wrap calculator. Enter top and bottom diameter and height to get the exact wrap width, or the arc template for a tapered tumbler, in inches and mm.
+- [Print size guide](https://truepart-fabrication.onrender.com/tools/print-size-guide/): Typical print sizes for left chest, full front, full back, sleeve, and hat logos, for adult and youth sizes, in inches and cm. Free print placement guide.
+- [Artwork checker](https://truepart-fabrication.onrender.com/tools/artwork-checker/): Free artwork checker: see your image's DPI at print size, the largest size it prints sharp, and if it has a transparent background. Nothing is uploaded.
+- [Sign letter height calculator](https://truepart-fabrication.onrender.com/tools/sign-letter-height/): How big should sign letters be? Enter the viewing distance to get a recommended letter height for best readability, using the common 1 inch per 10 feet rule.
+- [Gang sheet planner](https://truepart-fabrication.onrender.com/tools/gang-sheet-planner/): Free DTF gang sheet planner: see how many designs fit on a sheet, how many sheets a run needs, and a layout preview. Tries both orientations.
+- [How to prepare artwork for printing](https://truepart-fabrication.onrender.com/guides/artwork-for-printing/): File types, resolution, sizing, colors, and fonts: how to send logo artwork for shirts, signs, tumblers, and name plates so it prints right the first time.
+- [DTF transfer care instructions](https://truepart-fabrication.onrender.com/guides/dtf-care-instructions/): How to wash, dry, and iron shirts with DTF transfers so the print lasts: inside out, cool to warm water, no bleach, low heat. Printable care card included.
+- [Free tools](https://truepart-fabrication.onrender.com/tools/): Every free sizing, parts, and printing tool on one page.
+
+### How to prepare artwork for printing
+1. Send the best file you have: Vector files print sharpest at any size: SVG, PDF, AI, or EPS. If you only have a pixel image, send the largest PNG you have, ideally with a transparent background. Avoid screenshots and images copied from websites or social media.
+2. Check the resolution at print size: Pixel images should be about 300 DPI at the final print size. A 3,000-pixel-wide image prints sharp up to about 10 inches wide. Check yours in seconds with the artwork checker.
+3. Tell us the size and placement: Give the finished width in inches and where it goes: left chest, full back, the front of a sign, around a tumbler. The print size guide lists typical sizes for shirts and hats, and the tumbler wrap calculator gives the exact wrap size.
+4. Name your colors: If your brand has exact colors, send the Pantone, hex, or RGB values. Screens show color differently, so for a close match we'll print a test or show a proof photo before the run.
+5. Outline or include fonts: In vector files, convert text to outlines (curves) so the font can't swap. Otherwise, tell us the font names. Keep small text at least about 6 pt, and thin lines at least 0.5 pt, so they print cleanly.
+6. Approve the proof: We send a proof with the size, placement, and colors before anything is printed. Check spelling, phone numbers, and sizes carefully. After approval, the run is made exactly to the proof.
+
+### DTF transfer care instructions
+1. Wait before the first wash: Give a new print at least 24 hours before washing so the adhesive finishes setting.
+2. Turn it inside out: Washing inside out keeps the print from rubbing against zippers, buttons, and rough fabrics.
+3. Use cool to warm water: Cold or warm water and a gentle or normal cycle are best. Avoid hot washes.
+4. Skip bleach and fabric softener: Use a regular detergent. Bleach and softener can weaken the print's bond over time.
+5. Dry on low or hang dry: Tumble dry on low heat, or hang to dry. High dryer heat is the main thing that shortens print life.
+6. Never iron the print directly: Iron inside out, or put a cloth or parchment paper over the print. Don't dry clean.
+
+### Printing FAQ
+Q: What file types do you accept for printing?
+A: Vector files are best: SVG, PDF, AI, or EPS. We also accept high-resolution PNG and JPG. Check an image with our free artwork checker, and see how to prepare artwork.
+Q: Can I supply my own shirts, tumblers, or blanks?
+A: Usually, yes. Tell us what you have when you request a quote. We'll confirm the material will take the print before we start, or we can source the blanks for you.
+Q: Will I see a proof before you print?
+A: Yes. Every printing job gets a proof with the size, placement, and colors, and nothing is printed until you approve it.
+Q: How do I wash shirts with DTF transfers?
+A: Wait 24 hours, wash inside out in cool to warm water, skip bleach and softener, and tumble dry low or hang dry. See the full DTF care instructions.

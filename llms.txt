@@ -87,3 +87,13 @@
 - [Full text of key pages](https://truepart-fabrication.onrender.com/llms-full.txt)
 - [Sitemap](https://truepart-fabrication.onrender.com/sitemap.xml)
 - [What's new feed](https://truepart-fabrication.onrender.com/feed.xml)
+
+## Printing tools and guides
+- [Tumbler wrap calculator](https://truepart-fabrication.onrender.com/tools/tumbler-wrap-calculator/): Free tumbler wrap calculator. Enter top and bottom diameter and height to get the exact wrap width, or the arc template for a tapered tumbler, in inches and mm.
+- [Print size guide](https://truepart-fabrication.onrender.com/tools/print-size-guide/): Typical print sizes for left chest, full front, full back, sleeve, and hat logos, for adult and youth sizes, in inches and cm. Free print placement guide.
+- [Artwork checker](https://truepart-fabrication.onrender.com/tools/artwork-checker/): Free artwork checker: see your image's DPI at print size, the largest size it prints sharp, and if it has a transparent background. Nothing is uploaded.
+- [Sign letter height calculator](https://truepart-fabrication.onrender.com/tools/sign-letter-height/): How big should sign letters be? Enter the viewing distance to get a recommended letter height for best readability, using the common 1 inch per 10 feet rule.
+- [Gang sheet planner](https://truepart-fabrication.onrender.com/tools/gang-sheet-planner/): Free DTF gang sheet planner: see how many designs fit on a sheet, how many sheets a run needs, and a layout preview. Tries both orientations.
+- [How to prepare artwork for printing](https://truepart-fabrication.onrender.com/guides/artwork-for-printing/): File types, resolution, sizing, colors, and fonts: how to send logo artwork for shirts, signs, tumblers, and name plates so it prints right the first time.
+- [DTF transfer care instructions](https://truepart-fabrication.onrender.com/guides/dtf-care-instructions/): How to wash, dry, and iron shirts with DTF transfers so the print lasts: inside out, cool to warm water, no bleach, low heat. Printable care card included.
+- [Free tools](https://truepart-fabrication.onrender.com/tools/): Every free sizing, parts, and printing tool on one page.

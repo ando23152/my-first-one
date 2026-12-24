@@ -1,0 +1,4 @@
+Contact: mailto:ando23152@gmail.com
+Expires: 2027-12-31T23:59:00.000Z
+Preferred-Languages: en, es
+Canonical: https://truepart-fabrication.onrender.com/.well-known/security.txt
