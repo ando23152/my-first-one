@@ -9,3 +9,12 @@ The published pages already had changes (the viper logo, the part builder) that 
 If the site is ever rebuilt with `build.py`, run `seo_pass.py` on the output afterward.
 
 Search engines stay blocked until go-live: robots.txt has `Disallow: /` and every page has `noindex`.
+
+## At go-live
+When robots.txt switches to `Allow: /`, also add these lines. The tool and catalog filter links (adapter builder, hose size finder, parts brand filter) create about 250 parameter URLs that all point back to one page each (OpenSEO full audit, Dec 24, 2026):
+
+```
+Disallow: /tools/adapter-builder/?
+Disallow: /tools/hose-size-finder/?
+Disallow: /parts/?
+```

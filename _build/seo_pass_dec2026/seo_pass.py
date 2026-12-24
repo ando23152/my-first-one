@@ -234,12 +234,24 @@ for dp, dn, fn in os.walk(S):
             open(path, "w", encoding="utf-8").write(h)
             rel = os.path.relpath(path, S).replace(os.sep, "/"); changed.add(rel[:-10] if rel.endswith("index.html") else rel)
 
+# responsive logo sizes (header shows the mark ~108 px wide, footer logo 220 px)
+for dp, dn, fn in os.walk(S):
+    dn[:] = [d for d in dn if d not in ("_build", ".git", "assets")]
+    for f in fn:
+        if not f.endswith(".html"): continue
+        path = os.path.join(dp, f); h = open(path, encoding="utf-8").read(); o = h
+        h = re.sub(r'src="((?:\.\./)*)assets/img/logo-mark-240\.webp\?v=1"(?! srcset)',
+                   r'src="\1assets/img/logo-mark-240.webp?v=1" srcset="\1assets/img/logo-mark-120.webp?v=1 120w, \1assets/img/logo-mark-240.webp?v=1 240w" sizes="110px"', h)
+        h = re.sub(r'src="((?:\.\./)*)assets/img/logo-black-440\.webp\?v=1"(?! srcset)',
+                   r'src="\1assets/img/logo-black-440.webp?v=1" srcset="\1assets/img/logo-black-220.webp?v=1 220w, \1assets/img/logo-black-440.webp?v=1 440w" sizes="220px"', h)
+        if h != o: open(path, "w", encoding="utf-8").write(h)
+
 img = os.path.join(S, "assets/img")
 def webp(src, dst, w):
     im = Image.open(os.path.join(img, src)); im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
     im.save(os.path.join(img, dst), "WEBP", quality=88, method=6)
 webp("logo-mark.png", "logo-mark-240.webp", 240); webp("logo-black.png", "logo-black-440.webp", 440)
-webp("logo-black.png", "logo-black-520.webp", 520); webp("logo-black.png", "logo-black-800.webp", 800)
+webp("logo-black.png", "logo-black-520.webp", 520); webp("logo-mark.png", "logo-mark-120.webp", 120); webp("logo-black.png", "logo-black-220.webp", 220); webp("logo-black.png", "logo-black-800.webp", 800)
 
 h = rd("sitemap/")
 if "services/uv-printing/" not in h:
