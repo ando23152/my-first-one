@@ -3,6 +3,8 @@
 
 # Search engines and AI assistants are welcome: they read the site to answer questions and send customers.
 User-agent: *
+# Content signals: yes to search, yes to AI answers that cite us, yes to training.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /tools/adapter-builder/?
 Disallow: /tools/hose-size-finder/?
@@ -11,7 +13,8 @@ Disallow: /cart/
 Disallow: /order/
 Disallow: /_build/
 
-# Named AI crawlers (ChatGPT, Claude, Perplexity, Gemini, Apple). Allowed like everyone else; listed so the choice is explicit.
+# Named AI crawlers and assistants (ChatGPT, Claude, Grok/xAI, Perplexity, Gemini, Apple, Copilot, Meta, Amazon, DuckDuckGo, Mistral).
+# Allowed like everyone else; listed so the choice is explicit. xAI publishes no official token, so the names seen in the wild are listed.
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -23,6 +26,16 @@ User-agent: Perplexity-User
 User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: Bingbot
+User-agent: GrokBot
+User-agent: xAI-Grok
+User-agent: Grok-DeepSearch
+User-agent: xAI-SearchBot
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: MistralAI-User
+User-agent: CCBot
 Allow: /
 Disallow: /tools/adapter-builder/?
 Disallow: /tools/hose-size-finder/?
@@ -33,3 +46,5 @@ Disallow: /_build/
 
 Sitemap: https://BASE/sitemap.xml
 # AI summary of the site: https://BASE/llms.txt and https://BASE/llms-full.txt
+# Markdown copies of key pages: add index.md to any page address, e.g. https://BASE/services/index.md
+# Free data (CSV): https://BASE/data/

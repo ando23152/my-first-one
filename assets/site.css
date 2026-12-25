@@ -15,3 +15,12 @@
 .tw-fig svg,#gs-fig svg{color:var(--muted)}
 .xform .full{grid-column:1/-1}
 @media print{.skip,.bm-hint,noscript,.tool-out+.acts2,.acts2 .tbtn{display:none!important}.tool-out{color:#000!important}.tool-out b{color:#000!important}#gs-fig rect[fill]{fill:#999!important}}
+
+/* imp2-1225: toolbox bar, quick answers, citations, cheat sheet, print URL */
+.pbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}.pbar .upd{font:500 .72rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.qa-box{margin-top:20px;max-width:760px;border-left:3px solid var(--accent);background:var(--surface);padding:14px 18px;border-radius:0 8px 8px 0}.qa-box b{font:500 .72rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hi)}.qa-box p{margin:6px 0 0;color:var(--ink);line-height:1.6}
+.cite{margin:10px 0 40px;max-width:820px;color:var(--muted);font-size:.9rem}.cite summary{cursor:pointer;color:var(--muted)}.cite p{margin:10px 0;word-break:break-word}
+.tb-note{color:var(--faint);font-size:.9rem;margin:-6px 0 16px}
+.cs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}.cs-box{border:1px solid var(--line);border-radius:10px;padding:16px}.cs-box h2{font-size:1.05rem;margin:0 0 10px}.cs-box{min-width:0;overflow:hidden}.cs-box .ptable{width:100%!important;min-width:0!important;table-layout:fixed;font-size:.88rem;display:table}.cs-box .ptable th,.cs-box .ptable td{white-space:normal!important;padding:7px 8px!important;overflow-wrap:anywhere;position:static!important}
+#print-url{display:none}
+@media print{.pbar,.cite,#rel-tools,#toolbox{display:none!important}#print-url{display:block!important;margin-top:24px;font-size:10pt;color:#000}.cs-grid{grid-template-columns:1fr 1fr;gap:10px}.cs-box{break-inside:avoid;border-color:#999}.qa-box{background:none;border-color:#000}.qa-box p,.qa-box b{color:#000}}
